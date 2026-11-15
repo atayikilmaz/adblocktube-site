@@ -1,18 +1,29 @@
 # AdBlockTube
 
-> AdBlockTube, made by Shidin (contact: shidin@shidin.com), is a free video browser for iPhone (iOS 26 or later). It blocks video ads, banners and trackers, keeps playing in the background with the screen locked, and opens YouTube, YouTube Music, Twitch, Kick, Reddit, X and Instagram with native iOS tabs instead of an address bar. Independent; not affiliated with YouTube or Google.
+> AdBlockTube, made by Shidin (contact: shidin@shidin.com), is a free video browser for iPhone (iOS 26 or later). It blocks YouTube video ads, banners and trackers, keeps playing in the background with the screen locked, and opens YouTube, YouTube Music, Twitch, Kick, Reddit, X and Instagram with native iOS tabs instead of an address bar. Independent; not affiliated with YouTube or Google.
 
 - Free: ad, tracker and sponsor-segment skipping, dislike counts, background play, Lock Screen controls, Picture in Picture, AirPlay, Spatial Audio, hold for 2× speed, sleep timer, Privacy Lock (Face ID), Home Screen widget, 13 languages. The free version shows one banner ad.
 - Pro (monthly, yearly with free trial for eligible new subscribers, or lifetime): no banner, CarPlay, Up Next queue with saved queues.
+- Twitch ads are stitched into the stream by Twitch, so AdBlockTube mutes and hides them while they run rather than removing them.
 - Does not download or store videos. iPhone only; no iPad layout or Android version.
 - Filter lists and site scripts update over the air as a signed bundle, without App Store updates.
 
 ## Pages
 
 - [Home](https://adblocktube.com/): features, Free vs Pro, FAQ
-- [How to play YouTube in the background on iPhone](https://adblocktube.com/youtube-background-play-iphone/)
 - [How to block YouTube ads on iPhone](https://adblocktube.com/block-youtube-ads-iphone/)
+- [How to play YouTube in the background on iPhone](https://adblocktube.com/youtube-background-play-iphone/)
 - [How to use YouTube Picture in Picture on iPhone](https://adblocktube.com/youtube-picture-in-picture-iphone/)
+- [How to skip sponsor segments in YouTube videos on iPhone](https://adblocktube.com/skip-youtube-sponsor-segments-iphone/)
+- [How to play YouTube Music in the background on iPhone](https://adblocktube.com/youtube-music-background-play-iphone/)
+- [How to play YouTube Music in CarPlay](https://adblocktube.com/youtube-music-carplay/)
+- [How to set a YouTube sleep timer on iPhone](https://adblocktube.com/youtube-sleep-timer-iphone/)
+- [How to watch YouTube at 2× speed on iPhone](https://adblocktube.com/youtube-playback-speed-iphone/)
+- [How to see YouTube dislike counts on iPhone](https://adblocktube.com/youtube-dislike-count-iphone/)
 - [Support](https://adblocktube.com/support/)
 - [Privacy policy](https://adblocktube.com/privacy/)
 - [App Store](https://apps.apple.com/app/id6827962789)
+
+## Other languages
+
+[Deutsch](https://adblocktube.com/de/), [Español](https://adblocktube.com/es/), [Français](https://adblocktube.com/fr/), [Italiano](https://adblocktube.com/it/), [Português (Brasil)](https://adblocktube.com/pt-br/), [日本語](https://adblocktube.com/ja/), [한국어](https://adblocktube.com/ko/), [简体中文](https://adblocktube.com/zh-hans/), [Русский](https://adblocktube.com/ru/), [العربية](https://adblocktube.com/ar/), [हिन्दी](https://adblocktube.com/hi/)
