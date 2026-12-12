@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CarPlayでYouTube Musicを広告なしで聴く方法</title>
+<title>CarPlayでYouTube Musicを聴く方法</title>
 <meta name="description" content="AdBlockTube Proで、車のCarPlay画面にYouTube Music。おすすめ、もう一度聴く、「次に再生」キュー、Siriに対応、広告なし。">
 <link rel="canonical" href="https://adblocktube.com/ja/youtube-music-carplay/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/youtube-music-carplay/">
@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ja/youtube-music-carplay/">
 <meta property="og:title" content="CarPlayでYouTube Musicを聴く方法">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "CarPlayでYouTube Musicを聴く方法",
       "description": "AdBlockTube Proで、車のCarPlay画面にYouTube Music。おすすめ、もう一度聴く、「次に再生」キュー、Siriに対応、広告なし。",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-15",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "CarPlayでYouTube Music",
           "item": "https://adblocktube.com/ja/youtube-music-carplay/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "ja",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "車に「CarPlayを使うには、iPhoneでProのロックを解除してください」と出ます",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "CarPlayにはProが必要です。iPhoneのアプリの設定で購入または復元すると、車の画面も自動で切り替わります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "車の画面が「YouTube Musicを読み込み中…」のままです",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "iPhoneでAdBlockTubeを一度開いてください。リストはアプリ内のYouTube Musicのページから作られるため、少なくとも一度読み込まれている必要があります。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "CarPlayでYouTubeの動画は見られますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "いいえ。CarPlayは運転者向けの動画アプリを認めていないため、AdBlockTubeは音声だけを再生します。"
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">AdBlockTube</a> / CarPlayでYouTube Music</nav>
     <h1>CarPlayでYouTube Musicを聴く方法</h1>
     <p class="lead">AdBlockTube Proなら、車のCarPlay画面にYouTube Musicのおすすめとキューが表示され、Siriに曲をかけてもらうこともできます。</p>
-    <p class="byline">2026年11月15日更新 · AdBlockTubeの開発元Shidin</p>
+    <p class="byline">2026年11月15日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
     <figure class="figure shot"><img src="/img/screen-05.jpg" alt="「次に再生」と「最後に再生」のあるキュー画面" width="540" height="1192" fetchpriority="high"></figure>
     <h2>手順</h2>
     <ol class="steps">
@@ -188,18 +177,8 @@
     <div class="related">
       <h2>ほかのガイド</h2>
       <ul>
-        <li><a href="/ja/block-youtube-ads-iphone/">iPhoneでYouTubeの広告をブロックする方法</a></li>
-        <li><a href="/ja/youtube-background-play-iphone/">iPhoneでYouTubeをバックグラウンド再生する方法</a></li>
-        <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでYouTubeをピクチャ・イン・ピクチャで見る方法</a></li>
-        <li><a href="/ja/skip-youtube-sponsor-segments-iphone/">iPhoneでYouTube動画のスポンサー区間をスキップする方法</a></li>
         <li><a href="/ja/youtube-music-background-play-iphone/">iPhoneでYouTube Musicをバックグラウンド再生する方法</a></li>
-        <li><a href="/ja/youtube-sleep-timer-iphone/">iPhoneでYouTubeにスリープタイマーをかける方法</a></li>
-        <li><a href="/ja/youtube-playback-speed-iphone/">iPhoneでYouTubeを2倍速で見る方法</a></li>
-        <li><a href="/ja/youtube-dislike-count-iphone/">iPhoneでYouTubeの低評価数を見る方法</a></li>
-        <li><a href="/ja/youtube-premium-alternative-iphone/">iPhoneで使える無料のYouTube Premium代替</a></li>
-        <li><a href="/ja/block-youtube-ads-safari-iphone/">iPhoneのSafariでYouTube広告をブロックする方法</a></li>
-        <li><a href="/ja/hide-youtube-shorts-iphone/">iPhoneでYouTubeショートを非表示にする方法</a></li>
-        <li><a href="/ja/twitch-ads-iphone/">iPhoneのTwitch広告をミュート・非表示にする方法</a></li>
+        <li><a href="/ja/youtube-background-play-iphone/">iPhoneでYouTubeをバックグラウンド再生する方法</a></li>
       </ul>
     </div>
   </div>
@@ -209,29 +188,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>ガイド</h2>
-        <ul>
-          <li><a href="/ja/block-youtube-ads-iphone/">YouTubeの広告をブロック</a></li>
-          <li><a href="/ja/youtube-background-play-iphone/">バックグラウンド再生</a></li>
-          <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでピクチャ・イン・ピクチャ</a></li>
-          <li><a href="/ja/skip-youtube-sponsor-segments-iphone/">スポンサー区間をスキップ</a></li>
-          <li><a href="/ja/youtube-music-background-play-iphone/">YouTube Musicをバックグラウンドで</a></li>
-          <li><a href="/ja/youtube-music-carplay/">CarPlayでYouTube Music</a></li>
-          <li><a href="/ja/youtube-sleep-timer-iphone/">YouTubeのスリープタイマー</a></li>
-          <li><a href="/ja/youtube-playback-speed-iphone/">YouTubeを2倍速で見る</a></li>
-          <li><a href="/ja/youtube-dislike-count-iphone/">YouTubeの低評価数を見る</a></li>
-          <li><a href="/ja/youtube-premium-alternative-iphone/">YouTube Premiumの代替</a></li>
-          <li><a href="/ja/block-youtube-ads-safari-iphone/">SafariのYouTube広告</a></li>
-          <li><a href="/ja/hide-youtube-shorts-iphone/">ショートを非表示</a></li>
-          <li><a href="/ja/twitch-ads-iphone/">iPhoneのTwitch広告</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ja/#guides">すべてのガイド</a></li>
+          <li><a href="/about/">このアプリについて（英語）</a></li>
+          <li><a href="/changelog/">更新履歴（英語）</a></li>
           <li><a href="/ja/support/">サポート</a></li>
           <li><a href="/privacy/">プライバシー（英語）</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -253,8 +217,8 @@
       </div>
     </div>
     <p>AdBlockTubeは独立したWebブラウザです。YouTube、Google、Twitch、そのほかアプリで開くどのサイトとも提携しておらず、承認や後援も受けていません。YouTubeはGoogle LLCの商標です。</p>
-    <p>AdBlockTubeの開発元：Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTubeの開発者：Ata Yıkılmaz（個人開発） · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

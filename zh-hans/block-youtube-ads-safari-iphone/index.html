@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/zh-hans/block-youtube-ads-safari-iphone/">
 <meta property="og:title" content="如何在 iPhone 的 Safari 中屏蔽 YouTube 广告">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "如何在 iPhone 的 Safari 中屏蔽 YouTube 广告",
       "description": "为什么 Safari 内容拦截器挡不住大多数 YouTube 视频广告，以及如何无广告观看从 Safari 打开的视频。",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "Safari 中的 YouTube 广告",
           "item": "https://adblocktube.com/zh-hans/block-youtube-ads-safari-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "zh-Hans",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "AdBlockTube 会屏蔽 Safari 里的广告吗？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不会。它的 Safari 扩展只把 YouTube 链接交给应用，广告在应用里去除。Safari 中的其他网站不受影响。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "可以关闭这个扩展吗？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "可以，随时在设置 → App → Safari 浏览器 → 扩展中关闭。之后 YouTube 链接会重新在 Safari 中打开。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "扩展会读取我的浏览记录吗？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不会。它只在 youtube.com 和 youtu.be 页面上运行，不向任何地方发送数据。"
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="导航路径"><a href="/zh-hans/">AdBlockTube</a> / Safari 中的 YouTube 广告</nav>
     <h1>如何在 iPhone 的 Safari 中屏蔽 YouTube 广告</h1>
     <p class="lead">Safari 内容拦截器能挡住横幅和跟踪器，但大多数 YouTube 视频广告照样播放。可靠的办法是让 YouTube 链接在能去除广告的应用里打开，AdBlockTube 的 Safari 扩展会自动帮你做到。</p>
-    <p class="byline">更新于 2026年11月28日 · AdBlockTube 开发者 Shidin</p>
+    <p class="byline">更新于 2026年11月28日 · AdBlockTube 开发者 Ata Yıkılmaz</p>
     <figure class="figure shot"><img src="/img/screen-03.jpg" alt="信息中的 YouTube 链接在 AdBlockTube 中打开" width="540" height="1192" fetchpriority="high"></figure>
 
     <h2>为什么 Safari 内容拦截器挡不住视频广告</h2>
@@ -196,17 +185,7 @@
       <h2>更多指南</h2>
       <ul>
         <li><a href="/zh-hans/block-youtube-ads-iphone/">如何在 iPhone 上屏蔽 YouTube 广告</a></li>
-        <li><a href="/zh-hans/youtube-background-play-iphone/">如何在 iPhone 上后台播放 YouTube</a></li>
-        <li><a href="/zh-hans/youtube-picture-in-picture-iphone/">如何在 iPhone 上用画中画看 YouTube</a></li>
-        <li><a href="/zh-hans/skip-youtube-sponsor-segments-iphone/">如何在 iPhone 上跳过 YouTube 视频里的赞助片段</a></li>
-        <li><a href="/zh-hans/youtube-music-background-play-iphone/">如何在 iPhone 上后台播放 YouTube Music</a></li>
-        <li><a href="/zh-hans/youtube-music-carplay/">如何在 CarPlay 车载上听 YouTube Music</a></li>
-        <li><a href="/zh-hans/youtube-sleep-timer-iphone/">如何在 iPhone 上给 YouTube 设置睡眠定时器</a></li>
-        <li><a href="/zh-hans/youtube-playback-speed-iphone/">如何在 iPhone 上用 2 倍速看 YouTube</a></li>
-        <li><a href="/zh-hans/youtube-dislike-count-iphone/">如何在 iPhone 上查看 YouTube 的踩数</a></li>
         <li><a href="/zh-hans/youtube-premium-alternative-iphone/">iPhone 上免费的 YouTube Premium 替代方案</a></li>
-        <li><a href="/zh-hans/hide-youtube-shorts-iphone/">如何在 iPhone 上隐藏 YouTube Shorts</a></li>
-        <li><a href="/zh-hans/twitch-ads-iphone/">如何在 iPhone 上静音并隐藏 Twitch 广告</a></li>
       </ul>
     </div>
   </div>
@@ -216,29 +195,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>指南</h2>
-        <ul>
-          <li><a href="/zh-hans/block-youtube-ads-iphone/">屏蔽 YouTube 广告</a></li>
-          <li><a href="/zh-hans/youtube-background-play-iphone/">后台播放</a></li>
-          <li><a href="/zh-hans/youtube-picture-in-picture-iphone/">iPhone 画中画</a></li>
-          <li><a href="/zh-hans/skip-youtube-sponsor-segments-iphone/">跳过赞助片段</a></li>
-          <li><a href="/zh-hans/youtube-music-background-play-iphone/">YouTube Music 后台播放</a></li>
-          <li><a href="/zh-hans/youtube-music-carplay/">CarPlay 车载听 YouTube Music</a></li>
-          <li><a href="/zh-hans/youtube-sleep-timer-iphone/">YouTube 睡眠定时</a></li>
-          <li><a href="/zh-hans/youtube-playback-speed-iphone/">2 倍速看 YouTube</a></li>
-          <li><a href="/zh-hans/youtube-dislike-count-iphone/">查看 YouTube 踩数</a></li>
-          <li><a href="/zh-hans/youtube-premium-alternative-iphone/">YouTube Premium 替代</a></li>
-          <li><a href="/zh-hans/block-youtube-ads-safari-iphone/">Safari 中的 YouTube 广告</a></li>
-          <li><a href="/zh-hans/hide-youtube-shorts-iphone/">隐藏 YouTube Shorts</a></li>
-          <li><a href="/zh-hans/twitch-ads-iphone/">iPhone 上的 Twitch 广告</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/zh-hans/#guides">全部指南</a></li>
+          <li><a href="/about/">关于（英文）</a></li>
+          <li><a href="/changelog/">更新日志（英文）</a></li>
           <li><a href="/zh-hans/support/">支持</a></li>
           <li><a href="/privacy/">隐私政策（英文）</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -260,8 +224,8 @@
       </div>
     </div>
     <p>AdBlockTube 是一款独立的网页浏览器，与 YouTube、Google、Twitch 或它打开的任何网站均无关联，也未获得其认可或赞助。YouTube 是 Google LLC 的商标。</p>
-    <p>AdBlockTube 由 Shidin 开发 · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube 由独立开发者 Ata Yıkılmaz 开发 · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

@@ -40,7 +40,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:url" content="https://adblocktube.com/hi/youtube-picture-in-picture-iphone/">
 <meta property="og:title" content="iPhone पर YouTube पिक्चर इन पिक्चर में कैसे देखें">
 <meta property="og:description" content="बिना Premium के iPhone पर दूसरे ऐप चलाते हुए YouTube को छोटी तैरती विंडो में देखें। पिक्चर इन पिक्चर के स्टेप, और AirPlay से टीवी पर।">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "iPhone पर YouTube पिक्चर इन पिक्चर में कैसे देखें",
       "description": "बिना Premium के iPhone पर दूसरे ऐप चलाते हुए YouTube को छोटी तैरती विंडो में देखें। पिक्चर इन पिक्चर के स्टेप, और AirPlay से टीवी पर।",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "iPhone पर पिक्चर इन पिक्चर",
           "item": "https://adblocktube.com/hi/youtube-picture-in-picture-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "hi",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "क्या पिक्चर इन पिक्चर के लिए YouTube Premium चाहिए?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "नहीं। AdBlockTube में पिक्चर इन पिक्चर मुफ़्त है और YouTube अकाउंट की ज़रूरत नहीं।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "होम पर जाने पर विंडो क्यों नहीं आती?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "iOS सेटिंग्स → जनरल → पिक्चर इन पिक्चर → PiP अपने आप शुरू करें चेक करें। आप प्लेयर के पिक्चर इन पिक्चर बटन से भी शुरू कर सकते हैं।"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "क्या पिक्चर इन पिक्चर में भी विज्ञापन ब्लॉक होते हैं?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "हाँ। यह वही वीडियो है, जिसके विज्ञापन शुरू होने से पहले ही हटा दिए जाते हैं।"
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="ब्रेडक्रंब"><a href="/hi/">AdBlockTube</a> / iPhone पर पिक्चर इन पिक्चर</nav>
     <h1>iPhone पर YouTube पिक्चर इन पिक्चर में कैसे देखें</h1>
     <p class="lead">AdBlockTube में वीडियो चलाएँ और ऊपर स्वाइप करके होम पर जाएँ। वीडियो एक छोटी विंडो में चलता रहता है जिसे आप हिला सकते हैं, बड़ा-छोटा कर सकते हैं या किनारे छिपा सकते हैं।</p>
-    <p class="byline">28 नवंबर 2026 को अपडेट किया · Shidin, AdBlockTube के निर्माता</p>
+    <p class="byline">28 नवंबर 2026 को अपडेट किया · Ata Yıkılmaz, AdBlockTube के डेवलपर</p>
     <figure class="figure shot"><img src="/img/screen-08.jpg" alt="iPhone पर AdBlockTube: रुका हुआ वीडियो एक टैप में फिर चलाएँ" width="540" height="1192" fetchpriority="high"></figure>
     <h2>स्टेप</h2>
     <ol class="steps">
@@ -183,18 +172,8 @@
     <div class="related">
       <h2>और गाइड</h2>
       <ul>
-        <li><a href="/hi/block-youtube-ads-iphone/">iPhone पर YouTube विज्ञापन कैसे ब्लॉक करें</a></li>
         <li><a href="/hi/youtube-background-play-iphone/">iPhone पर YouTube बैकग्राउंड में कैसे चलाएँ</a></li>
-        <li><a href="/hi/skip-youtube-sponsor-segments-iphone/">iPhone पर YouTube वीडियो के स्पॉन्सर हिस्से कैसे स्किप करें</a></li>
-        <li><a href="/hi/youtube-music-background-play-iphone/">iPhone पर YouTube Music बैकग्राउंड में कैसे सुनें</a></li>
-        <li><a href="/hi/youtube-music-carplay/">CarPlay में YouTube Music कैसे सुनें</a></li>
-        <li><a href="/hi/youtube-sleep-timer-iphone/">iPhone पर YouTube का स्लीप टाइमर कैसे लगाएँ</a></li>
         <li><a href="/hi/youtube-playback-speed-iphone/">iPhone पर YouTube 2× स्पीड पर कैसे देखें</a></li>
-        <li><a href="/hi/youtube-dislike-count-iphone/">iPhone पर YouTube के डिसलाइक कैसे देखें</a></li>
-        <li><a href="/hi/youtube-premium-alternative-iphone/">iPhone के लिए मुफ़्त YouTube Premium विकल्प</a></li>
-        <li><a href="/hi/block-youtube-ads-safari-iphone/">iPhone पर Safari में YouTube विज्ञापन कैसे ब्लॉक करें</a></li>
-        <li><a href="/hi/hide-youtube-shorts-iphone/">iPhone पर YouTube Shorts कैसे छिपाएँ</a></li>
-        <li><a href="/hi/twitch-ads-iphone/">iPhone पर Twitch विज्ञापन कैसे म्यूट करें और छिपाएँ</a></li>
       </ul>
     </div>
   </div>
@@ -204,29 +183,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>गाइड</h2>
-        <ul>
-          <li><a href="/hi/block-youtube-ads-iphone/">YouTube विज्ञापन ब्लॉक करें</a></li>
-          <li><a href="/hi/youtube-background-play-iphone/">बैकग्राउंड प्ले</a></li>
-          <li><a href="/hi/youtube-picture-in-picture-iphone/">iPhone पर पिक्चर इन पिक्चर</a></li>
-          <li><a href="/hi/skip-youtube-sponsor-segments-iphone/">स्पॉन्सर हिस्से स्किप करें</a></li>
-          <li><a href="/hi/youtube-music-background-play-iphone/">YouTube Music बैकग्राउंड में</a></li>
-          <li><a href="/hi/youtube-music-carplay/">CarPlay में YouTube Music</a></li>
-          <li><a href="/hi/youtube-sleep-timer-iphone/">YouTube स्लीप टाइमर</a></li>
-          <li><a href="/hi/youtube-playback-speed-iphone/">YouTube 2× स्पीड पर</a></li>
-          <li><a href="/hi/youtube-dislike-count-iphone/">YouTube डिसलाइक देखें</a></li>
-          <li><a href="/hi/youtube-premium-alternative-iphone/">YouTube Premium विकल्प</a></li>
-          <li><a href="/hi/block-youtube-ads-safari-iphone/">Safari में YouTube विज्ञापन</a></li>
-          <li><a href="/hi/hide-youtube-shorts-iphone/">YouTube Shorts छिपाएँ</a></li>
-          <li><a href="/hi/twitch-ads-iphone/">iPhone पर Twitch विज्ञापन</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/hi/#guides">सभी गाइड</a></li>
+          <li><a href="/about/">परिचय (अंग्रेज़ी में)</a></li>
+          <li><a href="/changelog/">बदलावों की सूची (अंग्रेज़ी में)</a></li>
           <li><a href="/hi/support/">सहायता</a></li>
           <li><a href="/privacy/">गोपनीयता (अंग्रेज़ी में)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -248,8 +212,8 @@
       </div>
     </div>
     <p>AdBlockTube एक स्वतंत्र वेब ब्राउज़र है। यह YouTube, Google, Twitch या किसी भी साइट से जुड़ा नहीं है जिसे यह खोलता है, और न ही उनसे समर्थित या प्रायोजित है। YouTube, Google LLC का ट्रेडमार्क है।</p>
-    <p>AdBlockTube को Shidin ने बनाया है · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube को स्वतंत्र डेवलपर Ata Yıkılmaz ने बनाया है · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

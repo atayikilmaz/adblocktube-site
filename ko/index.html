@@ -40,7 +40,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ko/">
 <meta property="og:title" content="AdBlockTube: 광고 없이 보세요">
@@ -55,25 +55,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://adblocktube.com/#org",
-      "name": "Shidin",
-      "url": "https://shidin.com/",
-      "email": "shidin@shidin.com",
-      "brand": {
-        "@type": "Brand",
-        "name": "AdBlockTube",
-        "logo": "https://adblocktube.com/img/icon-512.png"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "shidin@shidin.com",
-        "availableLanguage": [
-          "en",
-          "tr"
-        ]
-      }
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
     },
     {
       "@type": "WebSite",
@@ -95,7 +85,7 @@
         "hi"
       ],
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       }
     },
     {
@@ -104,7 +94,7 @@
       "name": "AdBlockTube",
       "alternateName": "AdBlockTube: Video Ad Blocker",
       "description": "광고를 차단하고, 화면을 잠가도 백그라운드에서 계속 재생하며, YouTube, YouTube Music, Twitch, Kick, Reddit, X, Instagram을 네이티브 앱처럼 여는 iPhone용 동영상 브라우저.",
-      "operatingSystem": "iOS 26.0 or later",
+      "operatingSystem": "iOS 26.1 or later",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "Video player and web browser",
       "url": "https://adblocktube.com/ko/",
@@ -157,10 +147,10 @@
         "description": "무료 다운로드, Pro 구독 또는 평생 구입은 선택"
       },
       "author": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       }
     },
     {
@@ -227,7 +217,7 @@
           "name": "iPad나 Android에서도 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "iPhone용이며 iOS 26 이상이 필요합니다. iPad 화면과 Android 버전은 아직 없습니다."
+            "text": "iOS 26 이상의 iPhone과 iPadOS 26 이상의 iPad에서 사용할 수 있으며, iPad에서는 큰 화면에 맞춘 레이아웃으로 표시됩니다. Android 버전은 없습니다."
           }
         },
         {
@@ -274,7 +264,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">App Store에서 다운로드</a>
         </div>
-        <p class="meta">무료 · iPhone · iOS 26 이상 · 13개 언어</p>
+        <p class="meta">무료 · iPhone, iPad · iOS 26.1 이상 · 13개 언어</p>
       </div>
       <div class="hero-visual">
         <div class="device"><img src="/img/screen-01.jpg" alt="iPhone의 AdBlockTube: '광고 차단됨' 라벨이 붙은 동영상" width="540" height="1192" fetchpriority="high"></div>
@@ -424,6 +414,29 @@
     </div>
   </section>
 
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guides-title">가이드</h2>
+      </div>
+      <ul class="guide-list">
+        <li><a href="/ko/block-youtube-ads-iphone/">iPhone에서 YouTube 광고 차단하는 방법</a></li>
+        <li><a href="/ko/youtube-background-play-iphone/">iPhone에서 YouTube 백그라운드 재생하는 방법</a></li>
+        <li><a href="/ko/youtube-picture-in-picture-iphone/">iPhone에서 YouTube PiP(화면 속 화면)로 보는 방법</a></li>
+        <li><a href="/ko/skip-youtube-sponsor-segments-iphone/">iPhone에서 YouTube 영상의 스폰서 구간 건너뛰는 방법</a></li>
+        <li><a href="/ko/youtube-music-background-play-iphone/">iPhone에서 YouTube Music 백그라운드 재생하는 방법</a></li>
+        <li><a href="/ko/youtube-music-carplay/">CarPlay에서 YouTube Music 듣는 방법</a></li>
+        <li><a href="/ko/youtube-sleep-timer-iphone/">iPhone에서 YouTube 잠자기 타이머 맞추는 방법</a></li>
+        <li><a href="/ko/youtube-playback-speed-iphone/">iPhone에서 YouTube를 2배속으로 보는 방법</a></li>
+        <li><a href="/ko/youtube-dislike-count-iphone/">iPhone에서 YouTube 싫어요 수 보는 방법</a></li>
+        <li><a href="/ko/youtube-premium-alternative-iphone/">iPhone에서 쓰는 무료 YouTube Premium 대안</a></li>
+        <li><a href="/ko/block-youtube-ads-safari-iphone/">iPhone Safari에서 YouTube 광고 차단하는 방법</a></li>
+        <li><a href="/ko/hide-youtube-shorts-iphone/">iPhone에서 YouTube 쇼츠 숨기는 방법</a></li>
+        <li><a href="/ko/twitch-ads-iphone/">iPhone에서 Twitch 광고 음소거하고 숨기는 방법</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="faq" class="faq">
     <div class="narrow">
       <h2 class="faq-title">자주 묻는 질문</h2>
@@ -449,7 +462,7 @@
       </details>
       <details>
         <summary>iPad나 Android에서도 되나요?</summary>
-        <p>iPhone용이며 iOS 26 이상이 필요합니다. iPad 화면과 Android 버전은 아직 없습니다.</p>
+        <p>iOS 26 이상의 iPhone과 iPadOS 26 이상의 iPad에서 사용할 수 있으며, iPad에서는 큰 화면에 맞춘 레이아웃으로 표시됩니다. Android 버전은 없습니다.</p>
       </details>
       <details>
         <summary>AdBlockTube는 YouTube나 Google이 만들었나요?</summary>
@@ -472,29 +485,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>가이드</h2>
-        <ul>
-          <li><a href="/ko/block-youtube-ads-iphone/">YouTube 광고 차단</a></li>
-          <li><a href="/ko/youtube-background-play-iphone/">백그라운드 재생</a></li>
-          <li><a href="/ko/youtube-picture-in-picture-iphone/">iPhone에서 PiP 보기</a></li>
-          <li><a href="/ko/skip-youtube-sponsor-segments-iphone/">스폰서 구간 건너뛰기</a></li>
-          <li><a href="/ko/youtube-music-background-play-iphone/">YouTube Music 백그라운드 재생</a></li>
-          <li><a href="/ko/youtube-music-carplay/">CarPlay에서 YouTube Music</a></li>
-          <li><a href="/ko/youtube-sleep-timer-iphone/">YouTube 잠자기 타이머</a></li>
-          <li><a href="/ko/youtube-playback-speed-iphone/">YouTube 2배속으로 보기</a></li>
-          <li><a href="/ko/youtube-dislike-count-iphone/">YouTube 싫어요 수 보기</a></li>
-          <li><a href="/ko/youtube-premium-alternative-iphone/">YouTube Premium 대안</a></li>
-          <li><a href="/ko/block-youtube-ads-safari-iphone/">Safari의 YouTube 광고</a></li>
-          <li><a href="/ko/hide-youtube-shorts-iphone/">YouTube 쇼츠 숨기기</a></li>
-          <li><a href="/ko/twitch-ads-iphone/">iPhone의 Twitch 광고</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ko/#guides">모든 가이드</a></li>
+          <li><a href="/about/">소개(영어)</a></li>
+          <li><a href="/changelog/">업데이트 내역(영어)</a></li>
           <li><a href="/ko/support/">지원</a></li>
           <li><a href="/privacy/">개인정보 처리방침(영어)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -516,8 +514,8 @@
       </div>
     </div>
     <p>AdBlockTube는 독립적인 웹 브라우저입니다. YouTube, Google, Twitch 또는 앱이 여는 어떤 사이트와도 제휴하거나 승인·후원을 받지 않습니다. YouTube는 Google LLC의 상표입니다.</p>
-    <p>AdBlockTube 개발: Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube 개발: Ata Yıkılmaz (개인 개발자) · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

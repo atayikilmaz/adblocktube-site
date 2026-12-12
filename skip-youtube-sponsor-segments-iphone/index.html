@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to Skip Sponsor Segments in YouTube Videos on iPhone</title>
-<meta name="description" content="Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone automatically. Free, on by default, and you pick what to skip.">
+<meta name="description" content="Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone with SponsorBlock data. What is skipped, how to undo it, what it sends.">
 <link rel="canonical" href="https://adblocktube.com/skip-youtube-sponsor-segments-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/skip-youtube-sponsor-segments-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/skip-youtube-sponsor-segments-iphone/">
@@ -39,11 +39,11 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/skip-youtube-sponsor-segments-iphone/">
 <meta property="og:title" content="How to skip sponsor segments in YouTube videos on iPhone">
-<meta property="og:description" content="Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone automatically. Free, on by default, and you pick what to skip.">
+<meta property="og:description" content="Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone with SponsorBlock data. What is skipped, how to undo it, what it sends.">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -53,23 +53,42 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "How to skip sponsor segments in YouTube videos on iPhone",
-      "description": "Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone automatically. Free, on by default, and you pick what to skip.",
+      "description": "Skip sponsor reads, subscribe reminders and intros inside YouTube videos on iPhone with SponsorBlock data. What is skipped, how to undo it, what it sends.",
       "url": "https://adblocktube.com/skip-youtube-sponsor-segments-iphone/",
       "inLanguage": "en",
-      "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-12-12",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "Skip sponsor segments",
           "item": "https://adblocktube.com/skip-youtube-sponsor-segments-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "en",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is sponsor skipping free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. It is part of the free version and stays free."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it work in YouTube Music?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. In YouTube Music it skips the talking and skits in music videos, and you can pick the segments in Settings → YouTube Music."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A sponsor read was not skipped. Why?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nobody has marked that segment yet. New and less popular videos may not have any segments in the database."
-          }
         }
       ]
     }
@@ -145,63 +134,36 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">AdBlockTube</a> / Skip sponsor segments</nav>
     <h1>How to skip sponsor segments in YouTube videos on iPhone</h1>
-    <p class="lead">Watch YouTube in AdBlockTube and paid sponsor reads inside videos are skipped on their own. You choose which kinds of segments to skip.</p>
-    <p class="byline">Updated 15 November 2026 · By Shidin, makers of AdBlockTube</p>
-    <figure class="figure shot"><img src="/img/screen-01.jpg" alt="A YouTube video playing in AdBlockTube with ads blocked" width="540" height="1192" fetchpriority="high"></figure>
-    <h2>Steps</h2>
-    <ol class="steps">
-      <li>Install <a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a> from the App Store. It is free and needs iOS 26 or later.</li>
-      <li>Open YouTube from Home and play a video. Sponsor skipping is on from the first launch.</li>
-      <li>When a sponsor read starts, the video jumps past it and a short “Skipped Sponsor” note appears.</li>
-      <li>To change what is skipped, open Settings → YouTube → Segments to Skip.</li>
-    </ol>
+    <p class="lead">Sponsor reads are part of the video the creator uploaded, so ad blockers cannot remove them. What works is skipping over them using timestamps that viewers submit to SponsorBlock, a public database. AdBlockTube does this automatically on iPhone, on by default, with a notice and an Undo button each time.</p>
+    <p class="byline">Updated 12 December 2026 · By Ata Yıkılmaz, developer of AdBlockTube</p>
+    <figure class="figure shot"><img src="/img/screen-01.jpg" alt="A YouTube video playing in AdBlockTube" width="540" height="1192" fetchpriority="high"></figure>
+    <h2>How a skip looks</h2>
+    <p>When the video reaches a marked segment, it jumps to the end of it and a short “Skipped Sponsor” notice appears. Tap Undo on that notice to go back and watch it. Settings shows a running count of segments skipped.</p>
 
-    <h2>What can be skipped</h2>
-    <p>Segments are marked by viewers in a public, community-run database, so popular videos are usually covered within hours of upload. Four kinds are skipped by default:</p>
+    <h2>Choose what gets skipped</h2>
+    <p>Open Settings → YouTube → Segments to Skip. Four kinds are on by default: sponsor reads, self-promotion, interaction reminders (“like and subscribe”) and non-music parts of music videos. You can add intro animations, previews and recaps, filler tangents and end credits, or switch everything off with Skip Sponsor Segments.</p>
+    <p>YouTube Music has its own list in Settings → YouTube Music, where only the non-music talking is skipped unless you add more.</p>
+
+    <h2>Sponsor reads versus YouTube ads</h2>
+    <p>YouTube’s own ads are separate videos that YouTube inserts, and the app blocks those differently; see <a href="/block-youtube-ads-iphone/">blocking YouTube ads</a>. Sponsor reads are spoken by the creator in the video file itself. If you want to support a creator’s sponsors, turn the Sponsor category off and keep the rest.</p>
+
+    <h2 data-section="fix">When a segment is not skipped</h2>
     <ul>
-      <li><strong>Sponsor:</strong> paid promotions, referral links and ads read by the creator</li>
-      <li><strong>Self promotion:</strong> merch, donations and the creator’s other channels</li>
-      <li><strong>Interaction reminders:</strong> “like and subscribe” requests</li>
-      <li><strong>Non-music sections:</strong> talking and skits inside music videos</li>
+      <li><strong>Nobody has marked it yet.</strong> New or less-watched videos often have no segments. Popular channels are usually covered within hours of upload.</li>
+      <li><strong>The category is off.</strong> An intro or a recap is only skipped if you turned that kind on.</li>
+      <li><strong>The skip landed in the wrong place.</strong> Segments are voted on by viewers; a bad one is normally corrected by later votes. Tap Undo in the meantime.</li>
     </ul>
-    <p>You can also turn on intros, end cards and credits, previews and recaps, and filler tangents.</p>
 
-    <h2>Sponsor reads are not YouTube ads</h2>
-    <p>YouTube’s own video ads come from YouTube and are blocked separately; see <a href="/block-youtube-ads-iphone/">how to block YouTube ads on iPhone</a>. A sponsor read is part of the video file itself, recorded by the creator, so no ad blocker can remove it. The only way to avoid it is to jump past it, which is what AdBlockTube does with the timestamps from the database.</p>
+    <h2 data-section="limits">What it cannot do, and what it sends</h2>
+    <p>It cannot remove a sponsor mention that is woven into the content, and it does not skip anything in live streams. To look up segments, the app sends SponsorBlock only the first characters of a hash of the video id, not the id itself, your account or your history. The <a href="/privacy/">privacy policy</a> has the details.</p>
 
-    <h2>Privacy</h2>
-    <p>To look up segments, the app sends only a short prefix of a hash of the video id, never the full id, your account or your history. The details are in the <a href="/privacy/">privacy policy</a>.</p>
-
-    <div class="faq">
-      <details>
-        <summary>Is sponsor skipping free?</summary>
-        <p>Yes. It is part of the free version and stays free.</p>
-      </details>
-      <details>
-        <summary>Does it work in YouTube Music?</summary>
-        <p>Yes. In YouTube Music it skips the talking and skits in music videos, and you can pick the segments in Settings → YouTube Music.</p>
-      </details>
-      <details>
-        <summary>A sponsor read was not skipped. Why?</summary>
-        <p>Nobody has marked that segment yet. New and less popular videos may not have any segments in the database.</p>
-      </details>
-    </div>
+    <p class="tested">Sponsor skipping became on-by-default in version 1.4 (12 November 2026). Category names above match the English app in version 1.9.1.</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">Download AdBlockTube on the App Store</a></p>
     <div class="related">
       <h2>More guides</h2>
       <ul>
-        <li><a href="/block-youtube-ads-iphone/">How to block YouTube ads on iPhone</a></li>
-        <li><a href="/youtube-background-play-iphone/">How to play YouTube in the background on iPhone</a></li>
-        <li><a href="/youtube-picture-in-picture-iphone/">How to use YouTube Picture in Picture on iPhone</a></li>
-        <li><a href="/youtube-music-background-play-iphone/">How to play YouTube Music in the background on iPhone</a></li>
-        <li><a href="/youtube-music-carplay/">How to play YouTube Music in CarPlay</a></li>
-        <li><a href="/youtube-sleep-timer-iphone/">How to set a YouTube sleep timer on iPhone</a></li>
-        <li><a href="/youtube-playback-speed-iphone/">How to watch YouTube at 2× speed on iPhone</a></li>
         <li><a href="/youtube-dislike-count-iphone/">How to see YouTube dislike counts on iPhone</a></li>
-        <li><a href="/youtube-premium-alternative-iphone/">A free YouTube Premium alternative for iPhone</a></li>
-        <li><a href="/block-youtube-ads-safari-iphone/">How to block YouTube ads in Safari on iPhone</a></li>
-        <li><a href="/hide-youtube-shorts-iphone/">How to hide YouTube Shorts on iPhone</a></li>
-        <li><a href="/twitch-ads-iphone/">How to mute and hide Twitch ads on iPhone</a></li>
+        <li><a href="/block-youtube-ads-iphone/">How to block YouTube ads on iPhone</a></li>
       </ul>
     </div>
   </div>
@@ -211,29 +173,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Guides</h2>
-        <ul>
-          <li><a href="/block-youtube-ads-iphone/">Block YouTube ads on iPhone</a></li>
-          <li><a href="/youtube-background-play-iphone/">Background play on iPhone</a></li>
-          <li><a href="/youtube-picture-in-picture-iphone/">Picture in Picture on iPhone</a></li>
-          <li><a href="/skip-youtube-sponsor-segments-iphone/">Skip sponsor segments</a></li>
-          <li><a href="/youtube-music-background-play-iphone/">YouTube Music in the background</a></li>
-          <li><a href="/youtube-music-carplay/">YouTube Music in CarPlay</a></li>
-          <li><a href="/youtube-sleep-timer-iphone/">YouTube sleep timer</a></li>
-          <li><a href="/youtube-playback-speed-iphone/">Watch YouTube at 2×</a></li>
-          <li><a href="/youtube-dislike-count-iphone/">See YouTube dislikes</a></li>
-          <li><a href="/youtube-premium-alternative-iphone/">YouTube Premium alternative</a></li>
-          <li><a href="/block-youtube-ads-safari-iphone/">YouTube ads in Safari</a></li>
-          <li><a href="/hide-youtube-shorts-iphone/">Hide YouTube Shorts</a></li>
-          <li><a href="/twitch-ads-iphone/">Twitch ads on iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/#guides">All guides</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
           <li><a href="/support/">Support</a></li>
           <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -255,8 +202,8 @@
       </div>
     </div>
     <p>AdBlockTube is an independent web browser. It is not affiliated with, endorsed or sponsored by YouTube, Google, Twitch or any other site it opens. YouTube is a trademark of Google LLC.</p>
-    <p>AdBlockTube is made by Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube is made by Ata Yıkılmaz, an independent developer · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

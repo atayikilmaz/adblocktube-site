@@ -40,7 +40,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/es/">
 <meta property="og:title" content="AdBlockTube: vídeos sin anuncios">
@@ -55,25 +55,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://adblocktube.com/#org",
-      "name": "Shidin",
-      "url": "https://shidin.com/",
-      "email": "shidin@shidin.com",
-      "brand": {
-        "@type": "Brand",
-        "name": "AdBlockTube",
-        "logo": "https://adblocktube.com/img/icon-512.png"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "shidin@shidin.com",
-        "availableLanguage": [
-          "en",
-          "tr"
-        ]
-      }
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
     },
     {
       "@type": "WebSite",
@@ -95,7 +85,7 @@
         "hi"
       ],
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       }
     },
     {
@@ -104,7 +94,7 @@
       "name": "AdBlockTube",
       "alternateName": "AdBlockTube: Video Ad Blocker",
       "description": "Un navegador de vídeo para iPhone que bloquea anuncios, sigue reproduciendo en segundo plano con la pantalla bloqueada y abre YouTube, YouTube Music, Twitch, Kick, Reddit, X e Instagram como apps nativas.",
-      "operatingSystem": "iOS 26.0 or later",
+      "operatingSystem": "iOS 26.1 or later",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "Video player and web browser",
       "url": "https://adblocktube.com/es/",
@@ -157,10 +147,10 @@
         "description": "Descarga gratuita con suscripción Pro opcional o compra de por vida"
       },
       "author": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       }
     },
     {
@@ -227,7 +217,7 @@
           "name": "¿Funciona en iPad o Android?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Está hecha para iPhone y necesita iOS 26 o posterior. Todavía no hay diseño para iPad ni versión para Android."
+            "text": "Funciona en iPhone con iOS 26 o posterior y en iPad con iPadOS 26 o posterior, con un diseño propio para pantallas anchas. No hay versión para Android."
           }
         },
         {
@@ -274,7 +264,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">Descargar en el App Store</a>
         </div>
-        <p class="meta">Gratis · iPhone · iOS 26 o posterior · 13 idiomas</p>
+        <p class="meta">Gratis · iPhone, iPad · iOS 26.1 o posterior · 13 idiomas</p>
       </div>
       <div class="hero-visual">
         <div class="device"><img src="/img/screen-01.jpg" alt="AdBlockTube en iPhone: un vídeo con la etiqueta Anuncio bloqueado" width="540" height="1192" fetchpriority="high"></div>
@@ -424,6 +414,29 @@
     </div>
   </section>
 
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guides-title">Guías</h2>
+      </div>
+      <ul class="guide-list">
+        <li><a href="/es/block-youtube-ads-iphone/">Cómo bloquear los anuncios de YouTube en iPhone</a></li>
+        <li><a href="/es/youtube-background-play-iphone/">Cómo reproducir YouTube en segundo plano en iPhone</a></li>
+        <li><a href="/es/youtube-picture-in-picture-iphone/">Cómo usar YouTube en imagen en imagen en iPhone</a></li>
+        <li><a href="/es/skip-youtube-sponsor-segments-iphone/">Cómo saltar los patrocinios de los vídeos de YouTube en iPhone</a></li>
+        <li><a href="/es/youtube-music-background-play-iphone/">Cómo escuchar YouTube Music en segundo plano en iPhone</a></li>
+        <li><a href="/es/youtube-music-carplay/">Cómo escuchar YouTube Music en CarPlay</a></li>
+        <li><a href="/es/youtube-sleep-timer-iphone/">Cómo poner un temporizador de apagado a YouTube en iPhone</a></li>
+        <li><a href="/es/youtube-playback-speed-iphone/">Cómo ver YouTube a velocidad 2× en iPhone</a></li>
+        <li><a href="/es/youtube-dislike-count-iphone/">Cómo ver los «No me gusta» de YouTube en iPhone</a></li>
+        <li><a href="/es/youtube-premium-alternative-iphone/">Una alternativa gratis a YouTube Premium para iPhone</a></li>
+        <li><a href="/es/block-youtube-ads-safari-iphone/">Cómo bloquear anuncios de YouTube en Safari en iPhone</a></li>
+        <li><a href="/es/hide-youtube-shorts-iphone/">Cómo ocultar los Shorts de YouTube en iPhone</a></li>
+        <li><a href="/es/twitch-ads-iphone/">Cómo silenciar y ocultar los anuncios de Twitch en iPhone</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="faq" class="faq">
     <div class="narrow">
       <h2 class="faq-title">Preguntas</h2>
@@ -449,7 +462,7 @@
       </details>
       <details>
         <summary>¿Funciona en iPad o Android?</summary>
-        <p>Está hecha para iPhone y necesita iOS 26 o posterior. Todavía no hay diseño para iPad ni versión para Android.</p>
+        <p>Funciona en iPhone con iOS 26 o posterior y en iPad con iPadOS 26 o posterior, con un diseño propio para pantallas anchas. No hay versión para Android.</p>
       </details>
       <details>
         <summary>¿AdBlockTube es de YouTube o Google?</summary>
@@ -472,29 +485,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Guías</h2>
-        <ul>
-          <li><a href="/es/block-youtube-ads-iphone/">Bloquear anuncios de YouTube</a></li>
-          <li><a href="/es/youtube-background-play-iphone/">Reproducir en segundo plano</a></li>
-          <li><a href="/es/youtube-picture-in-picture-iphone/">Imagen en imagen en iPhone</a></li>
-          <li><a href="/es/skip-youtube-sponsor-segments-iphone/">Saltar patrocinios</a></li>
-          <li><a href="/es/youtube-music-background-play-iphone/">YouTube Music en segundo plano</a></li>
-          <li><a href="/es/youtube-music-carplay/">YouTube Music en CarPlay</a></li>
-          <li><a href="/es/youtube-sleep-timer-iphone/">Temporizador de YouTube</a></li>
-          <li><a href="/es/youtube-playback-speed-iphone/">Ver YouTube a 2×</a></li>
-          <li><a href="/es/youtube-dislike-count-iphone/">Ver los «No me gusta»</a></li>
-          <li><a href="/es/youtube-premium-alternative-iphone/">Alternativa a YouTube Premium</a></li>
-          <li><a href="/es/block-youtube-ads-safari-iphone/">Anuncios de YouTube en Safari</a></li>
-          <li><a href="/es/hide-youtube-shorts-iphone/">Ocultar los Shorts</a></li>
-          <li><a href="/es/twitch-ads-iphone/">Anuncios de Twitch en iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/es/#guides">Todas las guías</a></li>
+          <li><a href="/about/">Acerca de (en inglés)</a></li>
+          <li><a href="/changelog/">Novedades por versión (en inglés)</a></li>
           <li><a href="/es/support/">Soporte</a></li>
           <li><a href="/privacy/">Privacidad (en inglés)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -516,8 +514,8 @@
       </div>
     </div>
     <p>AdBlockTube es un navegador web independiente. No está afiliado, respaldado ni patrocinado por YouTube, Google, Twitch ni ningún otro sitio que abra. YouTube es una marca de Google LLC.</p>
-    <p>AdBlockTube está hecho por Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube lo desarrolla Ata Yıkılmaz, desarrollador independiente · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

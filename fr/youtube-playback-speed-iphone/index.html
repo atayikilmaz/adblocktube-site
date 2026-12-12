@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/fr/youtube-playback-speed-iphone/">
 <meta property="og:title" content="Comment regarder YouTube en vitesse 2× sur iPhone">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "Comment regarder YouTube en vitesse 2× sur iPhone",
       "description": "Maintenez une vidéo ou un Short YouTube sur iPhone pour la lire en 2×, glissez vers le bas pour garder la vitesse. Plus toutes les vitesses de 0,25× à 2×.",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-15",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "Regarder YouTube en 2×",
           "item": "https://adblocktube.com/fr/youtube-playback-speed-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "fr",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Le maintien pour 2× marche-t-il sur les Shorts ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui. Les Shorts s’ouvrent dans leur propre fil natif, et le maintien pour 2× comme le verrouillage vers le bas y fonctionnent aussi."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Peut-on aller plus vite que 2× ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non. L’app propose les mêmes vitesses que YouTube, jusqu’à 2×."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Est-ce gratuit ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui. Le maintien pour 2× et toutes les vitesses font partie de la version gratuite."
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/fr/">AdBlockTube</a> / Regarder YouTube en 2×</nav>
     <h1>Comment regarder YouTube en vitesse 2× sur iPhone</h1>
     <p class="lead">Dans AdBlockTube, maintenez le doigt sur une vidéo ou un Short pour la lire en 2×. Glissez vers le bas pendant le maintien et le 2× reste actif.</p>
-    <p class="byline">Mis à jour le 15 novembre 2026 · Par Shidin, créateurs d’AdBlockTube</p>
+    <p class="byline">Mis à jour le 15 novembre 2026 · Par Ata Yıkılmaz, développeur d’AdBlockTube</p>
     <figure class="figure shot"><img src="/img/screen-04.jpg" alt="Un Short verrouillé en 2× après un maintien et un glissement vers le bas" width="540" height="1192" fetchpriority="high"></figure>
     <h2>Étapes</h2>
     <ol class="steps">
@@ -180,18 +169,8 @@
     <div class="related">
       <h2>Autres guides</h2>
       <ul>
-        <li><a href="/fr/block-youtube-ads-iphone/">Comment bloquer les pubs YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-background-play-iphone/">Comment écouter YouTube en arrière-plan sur iPhone</a></li>
-        <li><a href="/fr/youtube-picture-in-picture-iphone/">Comment utiliser YouTube en image dans l’image sur iPhone</a></li>
         <li><a href="/fr/skip-youtube-sponsor-segments-iphone/">Comment sauter les passages sponsorisés des vidéos YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-music-background-play-iphone/">Comment écouter YouTube Music en arrière-plan sur iPhone</a></li>
-        <li><a href="/fr/youtube-music-carplay/">Comment écouter YouTube Music dans CarPlay</a></li>
-        <li><a href="/fr/youtube-sleep-timer-iphone/">Comment régler un minuteur de veille YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-dislike-count-iphone/">Comment voir les « Je n’aime pas » sur YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-premium-alternative-iphone/">Une alternative gratuite à YouTube Premium sur iPhone</a></li>
-        <li><a href="/fr/block-youtube-ads-safari-iphone/">Comment bloquer les pubs YouTube dans Safari sur iPhone</a></li>
-        <li><a href="/fr/hide-youtube-shorts-iphone/">Comment masquer les Shorts YouTube sur iPhone</a></li>
-        <li><a href="/fr/twitch-ads-iphone/">Comment couper et masquer les pubs Twitch sur iPhone</a></li>
+        <li><a href="/fr/youtube-picture-in-picture-iphone/">Comment utiliser YouTube en image dans l’image sur iPhone</a></li>
       </ul>
     </div>
   </div>
@@ -201,29 +180,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Guides</h2>
-        <ul>
-          <li><a href="/fr/block-youtube-ads-iphone/">Bloquer les pubs YouTube</a></li>
-          <li><a href="/fr/youtube-background-play-iphone/">Lecture en arrière-plan</a></li>
-          <li><a href="/fr/youtube-picture-in-picture-iphone/">Image dans l’image sur iPhone</a></li>
-          <li><a href="/fr/skip-youtube-sponsor-segments-iphone/">Sauter les sponsors</a></li>
-          <li><a href="/fr/youtube-music-background-play-iphone/">YouTube Music en arrière-plan</a></li>
-          <li><a href="/fr/youtube-music-carplay/">YouTube Music dans CarPlay</a></li>
-          <li><a href="/fr/youtube-sleep-timer-iphone/">Minuteur de veille YouTube</a></li>
-          <li><a href="/fr/youtube-playback-speed-iphone/">Regarder YouTube en 2×</a></li>
-          <li><a href="/fr/youtube-dislike-count-iphone/">Voir les « Je n’aime pas »</a></li>
-          <li><a href="/fr/youtube-premium-alternative-iphone/">Alternative à YouTube Premium</a></li>
-          <li><a href="/fr/block-youtube-ads-safari-iphone/">Pubs YouTube dans Safari</a></li>
-          <li><a href="/fr/hide-youtube-shorts-iphone/">Masquer les Shorts</a></li>
-          <li><a href="/fr/twitch-ads-iphone/">Pubs Twitch sur iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/fr/#guides">Tous les guides</a></li>
+          <li><a href="/about/">À propos (en anglais)</a></li>
+          <li><a href="/changelog/">Notes de version (en anglais)</a></li>
           <li><a href="/fr/support/">Assistance</a></li>
           <li><a href="/privacy/">Confidentialité (en anglais)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -245,8 +209,8 @@
       </div>
     </div>
     <p>AdBlockTube est un navigateur web indépendant. Il n’est ni affilié, ni approuvé, ni sponsorisé par YouTube, Google, Twitch ou tout autre site qu’il ouvre. YouTube est une marque de Google LLC.</p>
-    <p>AdBlockTube est développé par Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube est développé par Ata Yıkılmaz, développeur indépendant · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

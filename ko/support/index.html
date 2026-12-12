@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ko/support/">
 <meta property="og:title" content="지원">
@@ -52,6 +52,29 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
@@ -118,29 +141,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>가이드</h2>
-        <ul>
-          <li><a href="/ko/block-youtube-ads-iphone/">YouTube 광고 차단</a></li>
-          <li><a href="/ko/youtube-background-play-iphone/">백그라운드 재생</a></li>
-          <li><a href="/ko/youtube-picture-in-picture-iphone/">iPhone에서 PiP 보기</a></li>
-          <li><a href="/ko/skip-youtube-sponsor-segments-iphone/">스폰서 구간 건너뛰기</a></li>
-          <li><a href="/ko/youtube-music-background-play-iphone/">YouTube Music 백그라운드 재생</a></li>
-          <li><a href="/ko/youtube-music-carplay/">CarPlay에서 YouTube Music</a></li>
-          <li><a href="/ko/youtube-sleep-timer-iphone/">YouTube 잠자기 타이머</a></li>
-          <li><a href="/ko/youtube-playback-speed-iphone/">YouTube 2배속으로 보기</a></li>
-          <li><a href="/ko/youtube-dislike-count-iphone/">YouTube 싫어요 수 보기</a></li>
-          <li><a href="/ko/youtube-premium-alternative-iphone/">YouTube Premium 대안</a></li>
-          <li><a href="/ko/block-youtube-ads-safari-iphone/">Safari의 YouTube 광고</a></li>
-          <li><a href="/ko/hide-youtube-shorts-iphone/">YouTube 쇼츠 숨기기</a></li>
-          <li><a href="/ko/twitch-ads-iphone/">iPhone의 Twitch 광고</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ko/#guides">모든 가이드</a></li>
+          <li><a href="/about/">소개(영어)</a></li>
+          <li><a href="/changelog/">업데이트 내역(영어)</a></li>
           <li><a href="/ko/support/">지원</a></li>
           <li><a href="/privacy/">개인정보 처리방침(영어)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -162,8 +170,8 @@
       </div>
     </div>
     <p>AdBlockTube는 독립적인 웹 브라우저입니다. YouTube, Google, Twitch 또는 앱이 여는 어떤 사이트와도 제휴하거나 승인·후원을 받지 않습니다. YouTube는 Google LLC의 상표입니다.</p>
-    <p>AdBlockTube 개발: Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube 개발: Ata Yıkılmaz (개인 개발자) · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

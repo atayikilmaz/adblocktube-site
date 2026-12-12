@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Écouter YouTube Music dans CarPlay sans pub</title>
+<title>Comment écouter YouTube Music dans CarPlay</title>
 <meta name="description" content="YouTube Music sur l’écran CarPlay de votre voiture avec AdBlockTube Pro : vos sélections rapides, à réécouter, la file À suivre et Siri, sans pub.">
 <link rel="canonical" href="https://adblocktube.com/fr/youtube-music-carplay/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/youtube-music-carplay/">
@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/fr/youtube-music-carplay/">
 <meta property="og:title" content="Comment écouter YouTube Music dans CarPlay">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "Comment écouter YouTube Music dans CarPlay",
       "description": "YouTube Music sur l’écran CarPlay de votre voiture avec AdBlockTube Pro : vos sélections rapides, à réécouter, la file À suivre et Siri, sans pub.",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-15",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "YouTube Music dans CarPlay",
           "item": "https://adblocktube.com/fr/youtube-music-carplay/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "fr",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Pourquoi la voiture affiche « Débloquez Pro sur votre iPhone » ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "CarPlay nécessite Pro. Achetez-le ou restaurez-le dans les Réglages de l’app sur votre iPhone, et l’écran de la voiture se met à jour tout seul."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "L’écran affiche « Chargement de YouTube Music… ». Que faire ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ouvrez AdBlockTube une fois sur votre iPhone. Les listes viennent de la page YouTube Music dans l’app, qui doit avoir été chargée au moins une fois."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Puis-je regarder des vidéos YouTube dans CarPlay ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non. CarPlay n’autorise pas les apps vidéo pour le conducteur, donc AdBlockTube ne lit que le son."
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/fr/">AdBlockTube</a> / YouTube Music dans CarPlay</nav>
     <h1>Comment écouter YouTube Music dans CarPlay</h1>
     <p class="lead">Avec AdBlockTube Pro, YouTube Music s’affiche sur l’écran CarPlay de votre voiture avec vos sélections et votre file, et Siri peut lancer un morceau pour vous.</p>
-    <p class="byline">Mis à jour le 15 novembre 2026 · Par Shidin, créateurs d’AdBlockTube</p>
+    <p class="byline">Mis à jour le 15 novembre 2026 · Par Ata Yıkılmaz, développeur d’AdBlockTube</p>
     <figure class="figure shot"><img src="/img/screen-05.jpg" alt="File À suivre avec Lire ensuite et Lire en dernier" width="540" height="1192" fetchpriority="high"></figure>
     <h2>Étapes</h2>
     <ol class="steps">
@@ -188,18 +177,8 @@
     <div class="related">
       <h2>Autres guides</h2>
       <ul>
-        <li><a href="/fr/block-youtube-ads-iphone/">Comment bloquer les pubs YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-background-play-iphone/">Comment écouter YouTube en arrière-plan sur iPhone</a></li>
-        <li><a href="/fr/youtube-picture-in-picture-iphone/">Comment utiliser YouTube en image dans l’image sur iPhone</a></li>
-        <li><a href="/fr/skip-youtube-sponsor-segments-iphone/">Comment sauter les passages sponsorisés des vidéos YouTube sur iPhone</a></li>
         <li><a href="/fr/youtube-music-background-play-iphone/">Comment écouter YouTube Music en arrière-plan sur iPhone</a></li>
-        <li><a href="/fr/youtube-sleep-timer-iphone/">Comment régler un minuteur de veille YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-playback-speed-iphone/">Comment regarder YouTube en vitesse 2× sur iPhone</a></li>
-        <li><a href="/fr/youtube-dislike-count-iphone/">Comment voir les « Je n’aime pas » sur YouTube sur iPhone</a></li>
-        <li><a href="/fr/youtube-premium-alternative-iphone/">Une alternative gratuite à YouTube Premium sur iPhone</a></li>
-        <li><a href="/fr/block-youtube-ads-safari-iphone/">Comment bloquer les pubs YouTube dans Safari sur iPhone</a></li>
-        <li><a href="/fr/hide-youtube-shorts-iphone/">Comment masquer les Shorts YouTube sur iPhone</a></li>
-        <li><a href="/fr/twitch-ads-iphone/">Comment couper et masquer les pubs Twitch sur iPhone</a></li>
+        <li><a href="/fr/youtube-background-play-iphone/">Comment écouter YouTube en arrière-plan sur iPhone</a></li>
       </ul>
     </div>
   </div>
@@ -209,29 +188,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Guides</h2>
-        <ul>
-          <li><a href="/fr/block-youtube-ads-iphone/">Bloquer les pubs YouTube</a></li>
-          <li><a href="/fr/youtube-background-play-iphone/">Lecture en arrière-plan</a></li>
-          <li><a href="/fr/youtube-picture-in-picture-iphone/">Image dans l’image sur iPhone</a></li>
-          <li><a href="/fr/skip-youtube-sponsor-segments-iphone/">Sauter les sponsors</a></li>
-          <li><a href="/fr/youtube-music-background-play-iphone/">YouTube Music en arrière-plan</a></li>
-          <li><a href="/fr/youtube-music-carplay/">YouTube Music dans CarPlay</a></li>
-          <li><a href="/fr/youtube-sleep-timer-iphone/">Minuteur de veille YouTube</a></li>
-          <li><a href="/fr/youtube-playback-speed-iphone/">Regarder YouTube en 2×</a></li>
-          <li><a href="/fr/youtube-dislike-count-iphone/">Voir les « Je n’aime pas »</a></li>
-          <li><a href="/fr/youtube-premium-alternative-iphone/">Alternative à YouTube Premium</a></li>
-          <li><a href="/fr/block-youtube-ads-safari-iphone/">Pubs YouTube dans Safari</a></li>
-          <li><a href="/fr/hide-youtube-shorts-iphone/">Masquer les Shorts</a></li>
-          <li><a href="/fr/twitch-ads-iphone/">Pubs Twitch sur iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/fr/#guides">Tous les guides</a></li>
+          <li><a href="/about/">À propos (en anglais)</a></li>
+          <li><a href="/changelog/">Notes de version (en anglais)</a></li>
           <li><a href="/fr/support/">Assistance</a></li>
           <li><a href="/privacy/">Confidentialité (en anglais)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -253,8 +217,8 @@
       </div>
     </div>
     <p>AdBlockTube est un navigateur web indépendant. Il n’est ni affilié, ni approuvé, ni sponsorisé par YouTube, Google, Twitch ou tout autre site qu’il ouvre. YouTube est une marque de Google LLC.</p>
-    <p>AdBlockTube est développé par Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube est développé par Ata Yıkılmaz, développeur indépendant · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

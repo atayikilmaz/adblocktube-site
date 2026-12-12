@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ja/twitch-ads-iphone/">
 <meta property="og:title" content="iPhoneのTwitch広告を自動でミュート・非表示にする">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "iPhoneのTwitch広告を自動でミュート・非表示にする",
       "description": "Twitchの広告は配信そのものに入るため、iPhoneのブロッカーでは消せません。AdBlockTubeは配信が戻るまで音と映像を消します。",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "iPhoneのTwitch広告",
           "item": "https://adblocktube.com/ja/twitch-ads-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "ja",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "無料ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。Twitch 広告のミュートと非表示は、AdBlockTube のほかのサイトでの広告ブロックと同じく無料です。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "カウントダウンが見えるのはなぜ？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "意図的です。配信がいつ戻るかわかるよう、Twitch の表示とタイマーは残しています。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "オフにできますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。設定 → Twitch で「広告をブロック」をオフにすると、広告は通常どおり流れます。"
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">AdBlockTube</a> / iPhoneのTwitch広告</nav>
     <h1>iPhoneのTwitch広告を自動でミュート・非表示にする</h1>
     <p class="lead">Twitch は広告をライブ配信そのものに組み込むため、YouTube のように切り取ることはできません。AdBlockTube は次善の策をとります。広告の間は音を消して映像を暗くし、配信が戻った瞬間にどちらも元に戻します。</p>
-    <p class="byline">2026年11月28日更新 · AdBlockTubeの開発元Shidin</p>
+    <p class="byline">2026年11月28日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
     <figure class="figure promo"><img src="/img/appstore/iphone-09.jpg" alt="あらゆる動画サイトをひとつのアプリで。34 の動画・SNS サイトをすべて広告なしで。" width="603" height="1311" fetchpriority="high"></figure>
 
     <h2>手順</h2>
@@ -187,17 +176,7 @@
       <h2>ほかのガイド</h2>
       <ul>
         <li><a href="/ja/block-youtube-ads-iphone/">iPhoneでYouTubeの広告をブロックする方法</a></li>
-        <li><a href="/ja/youtube-background-play-iphone/">iPhoneでYouTubeをバックグラウンド再生する方法</a></li>
         <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでYouTubeをピクチャ・イン・ピクチャで見る方法</a></li>
-        <li><a href="/ja/skip-youtube-sponsor-segments-iphone/">iPhoneでYouTube動画のスポンサー区間をスキップする方法</a></li>
-        <li><a href="/ja/youtube-music-background-play-iphone/">iPhoneでYouTube Musicをバックグラウンド再生する方法</a></li>
-        <li><a href="/ja/youtube-music-carplay/">CarPlayでYouTube Musicを聴く方法</a></li>
-        <li><a href="/ja/youtube-sleep-timer-iphone/">iPhoneでYouTubeにスリープタイマーをかける方法</a></li>
-        <li><a href="/ja/youtube-playback-speed-iphone/">iPhoneでYouTubeを2倍速で見る方法</a></li>
-        <li><a href="/ja/youtube-dislike-count-iphone/">iPhoneでYouTubeの低評価数を見る方法</a></li>
-        <li><a href="/ja/youtube-premium-alternative-iphone/">iPhoneで使える無料のYouTube Premium代替</a></li>
-        <li><a href="/ja/block-youtube-ads-safari-iphone/">iPhoneのSafariでYouTube広告をブロックする方法</a></li>
-        <li><a href="/ja/hide-youtube-shorts-iphone/">iPhoneでYouTubeショートを非表示にする方法</a></li>
       </ul>
     </div>
   </div>
@@ -207,29 +186,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>ガイド</h2>
-        <ul>
-          <li><a href="/ja/block-youtube-ads-iphone/">YouTubeの広告をブロック</a></li>
-          <li><a href="/ja/youtube-background-play-iphone/">バックグラウンド再生</a></li>
-          <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでピクチャ・イン・ピクチャ</a></li>
-          <li><a href="/ja/skip-youtube-sponsor-segments-iphone/">スポンサー区間をスキップ</a></li>
-          <li><a href="/ja/youtube-music-background-play-iphone/">YouTube Musicをバックグラウンドで</a></li>
-          <li><a href="/ja/youtube-music-carplay/">CarPlayでYouTube Music</a></li>
-          <li><a href="/ja/youtube-sleep-timer-iphone/">YouTubeのスリープタイマー</a></li>
-          <li><a href="/ja/youtube-playback-speed-iphone/">YouTubeを2倍速で見る</a></li>
-          <li><a href="/ja/youtube-dislike-count-iphone/">YouTubeの低評価数を見る</a></li>
-          <li><a href="/ja/youtube-premium-alternative-iphone/">YouTube Premiumの代替</a></li>
-          <li><a href="/ja/block-youtube-ads-safari-iphone/">SafariのYouTube広告</a></li>
-          <li><a href="/ja/hide-youtube-shorts-iphone/">ショートを非表示</a></li>
-          <li><a href="/ja/twitch-ads-iphone/">iPhoneのTwitch広告</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ja/#guides">すべてのガイド</a></li>
+          <li><a href="/about/">このアプリについて（英語）</a></li>
+          <li><a href="/changelog/">更新履歴（英語）</a></li>
           <li><a href="/ja/support/">サポート</a></li>
           <li><a href="/privacy/">プライバシー（英語）</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -251,8 +215,8 @@
       </div>
     </div>
     <p>AdBlockTubeは独立したWebブラウザです。YouTube、Google、Twitch、そのほかアプリで開くどのサイトとも提携しておらず、承認や後援も受けていません。YouTubeはGoogle LLCの商標です。</p>
-    <p>AdBlockTubeの開発元：Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTubeの開発者：Ata Yıkılmaz（個人開発） · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

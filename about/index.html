@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About AdBlockTube and Its Developer</title>
+<meta name="description" content="Who makes AdBlockTube, how its ad blocking and filter updates work, what it will never do, and how to reach the developer.">
+<link rel="canonical" href="https://adblocktube.com/about/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+<meta name="apple-itunes-app" content="app-id=6827962789">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AdBlockTube">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:url" content="https://adblocktube.com/about/">
+<meta property="og:title" content="About AdBlockTube">
+<meta property="og:description" content="Who makes AdBlockTube, how its ad blocking and filter updates work, what it will never do, and how to reach the developer.">
+<meta property="og:image" content="https://adblocktube.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
+      "@type": "AboutPage",
+      "headline": "About AdBlockTube",
+      "description": "Who makes AdBlockTube, how its ad blocking and filter updates work, what it will never do, and how to reach the developer.",
+      "url": "https://adblocktube.com/about/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "image": "https://adblocktube.com/img/og.jpg",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      },
+      "publisher": {
+        "@id": "https://adblocktube.com/#author"
+      },
+      "about": {
+        "@id": "https://adblocktube.com/#app"
+      },
+      "mainEntityOfPage": "https://adblocktube.com/about/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AdBlockTube",
+          "item": "https://adblocktube.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://adblocktube.com/about/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/apple-touch-icon.png" alt="" width="28" height="28">AdBlockTube</a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="/#features">Features</a>
+      <a class="hide-sm" href="/#pro">Pro</a>
+      <a class="hide-sm" href="/#faq">FAQ</a>
+      <a class="btn btn-primary btn-small" href="https://apps.apple.com/app/id6827962789">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="article">
+  <div class="narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">AdBlockTube</a> / About</nav>
+    <h1>About AdBlockTube</h1>
+    <p class="lead">AdBlockTube is a video browser for iPhone and iPad, built and maintained by one independent developer, Ata Yıkılmaz. It opens YouTube, YouTube Music, Twitch and other sites as native-feeling apps, blocks their ads and trackers, and keeps playing in the background.</p>
+    <p class="byline">Updated 12 December 2026 · By Ata Yıkılmaz, developer of AdBlockTube</p>
+    <h2>Who makes it</h2>
+    <p>I’m Ata Yıkılmaz, an independent iOS developer. AdBlockTube is published on the App Store under my name (<a href="https://apps.apple.com/developer/ata-yikilmaz/id6824598172" rel="noopener">Ata Yikilmaz</a>), next to my other apps. I write the app, its filters and this site.</p>
+    <p>The first version reached the App Store on 6 November 2026. Since then there has been an update roughly every few days; the <a href="/changelog/">changelog</a> lists each one with its date.</p>
+
+    <h2>How the ad blocking works</h2>
+    <ul>
+      <li><strong>Lists you can check.</strong> EasyList, EasyPrivacy and a public “hide YouTube Shorts” list are converted into Apple’s WebKit content blockers with Brave’s open-source <em>adblock-rust</em> engine.</li>
+      <li><strong>Player scripts written for the app.</strong> Content blockers cannot remove YouTube’s in-video ads, because those ads come from the same servers as the videos. AdBlockTube runs its own scripts on YouTube’s player for that part.</li>
+      <li><strong>Public services for the extras.</strong> Sponsor segments come from SponsorBlock and dislike counts from Return YouTube Dislike, through their public APIs.</li>
+      <li><strong>Signed updates.</strong> Filters, site scripts and layouts are published as one bundle in a public GitHub repository, <a href="https://github.com/atayikilmaz/adblocktube-filters" rel="noopener">adblocktube-filters</a>. The app checks it when you open it, verifies its Ed25519 signature and file hashes, and only then switches to it. That is how a fix reaches your iPhone within hours, without an App Store update.</li>
+    </ul>
+
+    <h2>What it will not do</h2>
+    <ul>
+      <li>It does not download or save videos or songs. Everything streams from the site you opened, as it would in Safari.</li>
+      <li>It has no accounts and no server of its own that stores what you watch. Your history, queue and sign-ins stay on your device.</li>
+      <li>It is not affiliated with YouTube, Google, Twitch or any other site it opens.</li>
+    </ul>
+
+    <h2>How it is tested</h2>
+    <p>Each release is used on my own iPhone 15 before it is submitted, and the iPad and iPhone Duo layouts are checked in Apple’s Simulator. When YouTube changes something that breaks playback or lets an ad through, the fix goes out as a filter update and reaches the app within hours; the app versions in the changelog are for everything else.</p>
+
+    <h2>Free and Pro</h2>
+    <p>Blocking, background play, Picture in Picture and almost everything else are free. The free version shows one small banner ad from Google AdMob. Pro removes it and adds CarPlay and the Up Next queue. The <a href="/privacy/">privacy policy</a> lists every service the app talks to and what each one receives.</p>
+
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:shidin@shidin.com">shidin@shidin.com</a>, or use the <a href="/support/">support page</a>. Reports with the video link and the app version (Settings → About in the app) get fixed fastest.</p>
+    <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">Download AdBlockTube on the App Store</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>AdBlockTube</h2>
+        <ul>
+          <li><a href="/#guides">All guides</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Language</h2>
+        <ul class="langs">
+          <li><a href="https://adblocktube.com/about/" hreflang="en" lang="en" aria-current="page">English</a></li>
+        </ul>
+      </div>
+    </div>
+    <p>AdBlockTube is an independent web browser. It is not affiliated with, endorsed or sponsored by YouTube, Google, Twitch or any other site it opens. YouTube is a trademark of Google LLC.</p>
+    <p>AdBlockTube is made by Ata Yıkılmaz, an independent developer · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
+  </div>
+</footer>
+<script src="/lang.js" defer></script>
+</body>
+</html>

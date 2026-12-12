@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AdBlockTube">
-<meta property="og:locale" content="ar_AR">
+<meta property="og:locale" content="ar_SA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "بديل مجاني لـ YouTube Premium على iPhone",
       "description": "شاهد YouTube بلا إعلانات وفي الخلفية وبميزة صورة داخل صورة على iPhone دون دفع Premium. ما تحصل عليه، وما لا تحصل عليه، وكيف تبدأ.",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "بديل YouTube Premium",
           "item": "https://adblocktube.com/ar/youtube-premium-alternative-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "ar",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "هل هو مجاني فعلًا؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "نعم. حظر الإعلانات والتشغيل في الخلفية وصورة داخل صورة وتخطي الرعاة وعرض عدم الإعجاب كلها مجانية. Pro اختياري."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "هل أحتاج إلى حساب YouTube؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "لا. سجّل الدخول فقط إن أردت اشتراكاتك وقوائم التشغيل والسجل."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "هل يعمل مع YouTube Music؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "نعم. تُشغَّل الأغاني في مشغّل iOS في الخلفية، مع التحكم من شاشة القفل والتشغيل العشوائي والتكرار."
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/">AdBlockTube</a> / بديل YouTube Premium</nav>
     <h1>بديل مجاني لـ YouTube Premium على iPhone</h1>
     <p class="lead">يمنحك AdBlockTube مجانًا ميزات Premium التي يدفع معظم الناس من أجلها: بلا إعلانات، والتشغيل في الخلفية، وصورة داخل صورة. الشيء الوحيد الذي لا يفعله هو التنزيل للمشاهدة دون اتصال.</p>
-    <p class="byline">آخر تحديث 28 نوفمبر 2026 · Shidin، صانعو AdBlockTube</p>
+    <p class="byline">آخر تحديث 28 نوفمبر 2026 · Ata Yıkılmaz، مطوّر AdBlockTube</p>
     <figure class="figure promo"><img src="/img/appstore/iphone-01.jpg" alt="فيديوهاتك. بلا إعلانات. لا إعلانات فيديو ولا لافتات ولا أدوات تتبع." width="603" height="1311" fetchpriority="high"></figure>
 
     <h2>ما تحصل عليه مقارنةً بـ Premium</h2>
@@ -200,18 +189,8 @@
     <div class="related">
       <h2>أدلة أخرى</h2>
       <ul>
-        <li><a href="/ar/block-youtube-ads-iphone/">كيف تحظر إعلانات YouTube على iPhone</a></li>
         <li><a href="/ar/youtube-background-play-iphone/">كيف تشغّل YouTube في الخلفية على iPhone</a></li>
-        <li><a href="/ar/youtube-picture-in-picture-iphone/">كيف تشاهد YouTube بوضع صورة داخل صورة على iPhone</a></li>
-        <li><a href="/ar/skip-youtube-sponsor-segments-iphone/">كيف تتخطى مقاطع الرعاية في فيديوهات YouTube على iPhone</a></li>
-        <li><a href="/ar/youtube-music-background-play-iphone/">كيف تشغّل YouTube Music في الخلفية على iPhone</a></li>
-        <li><a href="/ar/youtube-music-carplay/">كيف تستمع إلى YouTube Music في CarPlay</a></li>
-        <li><a href="/ar/youtube-sleep-timer-iphone/">كيف تضبط مؤقت النوم لـ YouTube على iPhone</a></li>
-        <li><a href="/ar/youtube-playback-speed-iphone/">كيف تشاهد YouTube بسرعة 2× على iPhone</a></li>
-        <li><a href="/ar/youtube-dislike-count-iphone/">كيف ترى عدد عدم الإعجاب في YouTube على iPhone</a></li>
-        <li><a href="/ar/block-youtube-ads-safari-iphone/">كيف تحظر إعلانات YouTube في Safari على iPhone</a></li>
-        <li><a href="/ar/hide-youtube-shorts-iphone/">كيف تخفي YouTube Shorts على iPhone</a></li>
-        <li><a href="/ar/twitch-ads-iphone/">كيف تكتم إعلانات Twitch وتخفيها على iPhone</a></li>
+        <li><a href="/ar/block-youtube-ads-iphone/">كيف تحظر إعلانات YouTube على iPhone</a></li>
       </ul>
     </div>
   </div>
@@ -221,29 +200,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>الأدلة</h2>
-        <ul>
-          <li><a href="/ar/block-youtube-ads-iphone/">حظر إعلانات YouTube</a></li>
-          <li><a href="/ar/youtube-background-play-iphone/">التشغيل في الخلفية</a></li>
-          <li><a href="/ar/youtube-picture-in-picture-iphone/">صورة داخل صورة على iPhone</a></li>
-          <li><a href="/ar/skip-youtube-sponsor-segments-iphone/">تخطي مقاطع الرعاية</a></li>
-          <li><a href="/ar/youtube-music-background-play-iphone/">YouTube Music في الخلفية</a></li>
-          <li><a href="/ar/youtube-music-carplay/">YouTube Music في CarPlay</a></li>
-          <li><a href="/ar/youtube-sleep-timer-iphone/">مؤقت النوم لـ YouTube</a></li>
-          <li><a href="/ar/youtube-playback-speed-iphone/">YouTube بسرعة 2×</a></li>
-          <li><a href="/ar/youtube-dislike-count-iphone/">عدد عدم الإعجاب في YouTube</a></li>
-          <li><a href="/ar/youtube-premium-alternative-iphone/">بديل YouTube Premium</a></li>
-          <li><a href="/ar/block-youtube-ads-safari-iphone/">إعلانات YouTube في Safari</a></li>
-          <li><a href="/ar/hide-youtube-shorts-iphone/">إخفاء YouTube Shorts</a></li>
-          <li><a href="/ar/twitch-ads-iphone/">إعلانات Twitch على iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ar/#guides">كل الأدلة</a></li>
+          <li><a href="/about/">حول التطبيق (بالإنجليزية)</a></li>
+          <li><a href="/changelog/">سجل التغييرات (بالإنجليزية)</a></li>
           <li><a href="/ar/support/">الدعم</a></li>
           <li><a href="/privacy/">الخصوصية (بالإنجليزية)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -265,8 +229,8 @@
       </div>
     </div>
     <p>AdBlockTube متصفح ويب مستقل، ولا يرتبط بـ YouTube أو Google أو Twitch أو أي موقع آخر يفتحه، ولا يحظى بتأييدها أو رعايتها. YouTube علامة تجارية لشركة Google LLC.</p>
-    <p>AdBlockTube من تطوير Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>يطوّر AdBlockTube المطوّر المستقل Ata Yıkılmaz · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

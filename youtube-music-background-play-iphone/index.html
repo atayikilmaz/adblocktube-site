@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to Play YouTube Music in the Background on iPhone</title>
-<meta name="description" content="Keep YouTube Music playing on iPhone with the screen locked, without Premium. Lock Screen controls, shuffle, repeat and the next song loaded ahead.">
+<meta name="description" content="Keep YouTube Music playing on iPhone with the screen locked, without a Music Premium subscription: your queue, shuffle, repeat and gapless next songs.">
 <link rel="canonical" href="https://adblocktube.com/youtube-music-background-play-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/youtube-music-background-play-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/youtube-music-background-play-iphone/">
@@ -39,11 +39,11 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/youtube-music-background-play-iphone/">
 <meta property="og:title" content="How to play YouTube Music in the background on iPhone">
-<meta property="og:description" content="Keep YouTube Music playing on iPhone with the screen locked, without Premium. Lock Screen controls, shuffle, repeat and the next song loaded ahead.">
+<meta property="og:description" content="Keep YouTube Music playing on iPhone with the screen locked, without a Music Premium subscription: your queue, shuffle, repeat and gapless next songs.">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -53,23 +53,42 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "How to play YouTube Music in the background on iPhone",
-      "description": "Keep YouTube Music playing on iPhone with the screen locked, without Premium. Lock Screen controls, shuffle, repeat and the next song loaded ahead.",
+      "description": "Keep YouTube Music playing on iPhone with the screen locked, without a Music Premium subscription: your queue, shuffle, repeat and gapless next songs.",
       "url": "https://adblocktube.com/youtube-music-background-play-iphone/",
       "inLanguage": "en",
       "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-12",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "YouTube Music in the background",
           "item": "https://adblocktube.com/youtube-music-background-play-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "en",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do I need YouTube Premium or Music Premium?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Background play in AdBlockTube is free and works whether you are signed in or not."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I download songs for offline listening?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. AdBlockTube streams and never saves songs or videos to your iPhone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "The music stopped when I closed the app. Why?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Swiping an app away in the app switcher stops all of its playback; that is how iOS works. Go home or lock the screen instead."
-          }
         }
       ]
     }
@@ -145,61 +134,40 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">AdBlockTube</a> / YouTube Music in the background</nav>
     <h1>How to play YouTube Music in the background on iPhone</h1>
-    <p class="lead">Open YouTube Music in AdBlockTube, play a song and lock your iPhone. The music keeps going, with controls on the Lock Screen and in Control Center.</p>
-    <p class="byline">Updated 15 November 2026 · By Shidin, makers of AdBlockTube</p>
+    <p class="lead">The free YouTube Music app stops when you lock the screen; background listening is part of its paid plan. AdBlockTube plays YouTube Music songs in the iOS audio player instead, so they keep going on the Lock Screen and in other apps, with your own queue, shuffle and repeat. It is free.</p>
+    <p class="byline">Updated 12 December 2026 · By Ata Yıkılmaz, developer of AdBlockTube</p>
     <figure class="figure shot"><img src="/img/screen-02.jpg" alt="Lock Screen now-playing card with Spatial Audio, while the screen is off" width="540" height="1192" fetchpriority="high"></figure>
-    <h2>Steps</h2>
-    <ol class="steps">
-      <li>Install <a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a>. It is free and needs iOS 26 or later.</li>
-      <li>Open YouTube Music from Home. Sign in if you want your library, playlists and mixes; it is optional.</li>
-      <li>Play a song, album or playlist, then lock the screen or switch to another app.</li>
-      <li>Skip, pause and scrub from the Lock Screen, Control Center, the Dynamic Island or your AirPods.</li>
-    </ol>
+    <h2>How it plays</h2>
+    <p>You browse YouTube Music’s own pages inside the app: Home, Explore, your Library and search. When you pick a song, the page stays silent and the song is played by the iOS audio player, the one Apple Music uses. The next song in the queue is loaded ahead, so tracks follow each other without a gap even with the screen off.</p>
 
-    <h2>Why it keeps playing</h2>
-    <p>In the YouTube Music app, background play is part of a paid subscription, and in Safari the page is usually paused soon after the screen locks. AdBlockTube plays each song in the iOS audio player, the same one Apple Music uses, so iOS treats it like any music app. The next song is loaded ahead of time, so there is no gap between tracks even with the screen off.</p>
-
-    <h2>What works</h2>
+    <h2>Your library and queue</h2>
     <ul>
-      <li>Your queue, autoplay, shuffle and repeat, exactly as YouTube Music sets them</li>
-      <li>Lock Screen artwork, scrubbing and skip buttons</li>
-      <li>Spatial Audio on AirPods and AirPlay to speakers and TVs</li>
-      <li>A <a href="/youtube-sleep-timer-iphone/">sleep timer</a> that fades the music out</li>
-      <li>“Hey Siri, play … on AdBlockTube”</li>
-      <li>CarPlay with Pro; see <a href="/youtube-music-carplay/">YouTube Music in CarPlay</a></li>
+      <li>Sign in to see your playlists, mixes, Liked Songs and history. Without signing in you can still search and play.</li>
+      <li>The queue is YouTube Music’s own: autoplay, shuffle and repeat behave as they do on the site.</li>
+      <li>With Pro, Play Next and Play Last add songs to a separate Up Next queue you can save under a name.</li>
+      <li>On AirPods you get Spatial Audio; AirPlay sends the music to speakers and TVs.</li>
     </ul>
-    <div class="note"><p><strong>Ads too.</strong> Audio ads between songs and banners in YouTube Music are blocked, like everywhere else in the app.</p></div>
 
-    <div class="faq">
-      <details>
-        <summary>Do I need YouTube Premium or Music Premium?</summary>
-        <p>No. Background play in AdBlockTube is free and works whether you are signed in or not.</p>
-      </details>
-      <details>
-        <summary>Can I download songs for offline listening?</summary>
-        <p>No. AdBlockTube streams and never saves songs or videos to your iPhone.</p>
-      </details>
-      <details>
-        <summary>The music stopped when I closed the app. Why?</summary>
-        <p>Swiping an app away in the app switcher stops all of its playback; that is how iOS works. Go home or lock the screen instead.</p>
-      </details>
-    </div>
+    <h2>Save data on cellular</h2>
+    <p>Settings → Data &amp; Battery has a Music Saver switch. When you are signed in, it plays songs at 48 kbps instead of 128 from the next song on, on cellular, hotspots and in Low Data Mode. It is off until you turn it on, and free like the rest of the music features.</p>
+
+    <h2 data-section="fix">When a song won’t play</h2>
+    <ul>
+      <li><strong>One song won’t start.</strong> YouTube sometimes refuses to stream a particular track for a while. Skip to the next one and try that song again later.</li>
+      <li><strong>Wrong account or channel.</strong> Switch accounts from the More menu in YouTube Music; Sign Out is there too.</li>
+      <li><strong>Music stopped after you closed the app.</strong> Swiping the app away in the app switcher stops it, on purpose, as with any iOS app.</li>
+    </ul>
+
+    <h2 data-section="limits">What you don’t get</h2>
+    <p>There are no downloads for offline listening. Lyrics and podcasts come from YouTube Music’s pages, so they are there when YouTube shows them. CarPlay needs Pro; the <a href="/youtube-music-carplay/">CarPlay guide</a> shows what the car screen offers.</p>
+
+    <p class="tested">Podcasts and long mixes started working in 1.6 (17 November 2026), account and channel switching came in 1.9, and Music Saver in 1.9.1 (1 December 2026).</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">Download AdBlockTube on the App Store</a></p>
     <div class="related">
       <h2>More guides</h2>
       <ul>
-        <li><a href="/block-youtube-ads-iphone/">How to block YouTube ads on iPhone</a></li>
-        <li><a href="/youtube-background-play-iphone/">How to play YouTube in the background on iPhone</a></li>
-        <li><a href="/youtube-picture-in-picture-iphone/">How to use YouTube Picture in Picture on iPhone</a></li>
-        <li><a href="/skip-youtube-sponsor-segments-iphone/">How to skip sponsor segments in YouTube videos on iPhone</a></li>
         <li><a href="/youtube-music-carplay/">How to play YouTube Music in CarPlay</a></li>
         <li><a href="/youtube-sleep-timer-iphone/">How to set a YouTube sleep timer on iPhone</a></li>
-        <li><a href="/youtube-playback-speed-iphone/">How to watch YouTube at 2× speed on iPhone</a></li>
-        <li><a href="/youtube-dislike-count-iphone/">How to see YouTube dislike counts on iPhone</a></li>
-        <li><a href="/youtube-premium-alternative-iphone/">A free YouTube Premium alternative for iPhone</a></li>
-        <li><a href="/block-youtube-ads-safari-iphone/">How to block YouTube ads in Safari on iPhone</a></li>
-        <li><a href="/hide-youtube-shorts-iphone/">How to hide YouTube Shorts on iPhone</a></li>
-        <li><a href="/twitch-ads-iphone/">How to mute and hide Twitch ads on iPhone</a></li>
       </ul>
     </div>
   </div>
@@ -209,29 +177,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Guides</h2>
-        <ul>
-          <li><a href="/block-youtube-ads-iphone/">Block YouTube ads on iPhone</a></li>
-          <li><a href="/youtube-background-play-iphone/">Background play on iPhone</a></li>
-          <li><a href="/youtube-picture-in-picture-iphone/">Picture in Picture on iPhone</a></li>
-          <li><a href="/skip-youtube-sponsor-segments-iphone/">Skip sponsor segments</a></li>
-          <li><a href="/youtube-music-background-play-iphone/">YouTube Music in the background</a></li>
-          <li><a href="/youtube-music-carplay/">YouTube Music in CarPlay</a></li>
-          <li><a href="/youtube-sleep-timer-iphone/">YouTube sleep timer</a></li>
-          <li><a href="/youtube-playback-speed-iphone/">Watch YouTube at 2×</a></li>
-          <li><a href="/youtube-dislike-count-iphone/">See YouTube dislikes</a></li>
-          <li><a href="/youtube-premium-alternative-iphone/">YouTube Premium alternative</a></li>
-          <li><a href="/block-youtube-ads-safari-iphone/">YouTube ads in Safari</a></li>
-          <li><a href="/hide-youtube-shorts-iphone/">Hide YouTube Shorts</a></li>
-          <li><a href="/twitch-ads-iphone/">Twitch ads on iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/#guides">All guides</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
           <li><a href="/support/">Support</a></li>
           <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -253,8 +206,8 @@
       </div>
     </div>
     <p>AdBlockTube is an independent web browser. It is not affiliated with, endorsed or sponsored by YouTube, Google, Twitch or any other site it opens. YouTube is a trademark of Google LLC.</p>
-    <p>AdBlockTube is made by Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube is made by Ata Yıkılmaz, an independent developer · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

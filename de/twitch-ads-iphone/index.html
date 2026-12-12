@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/de/twitch-ads-iphone/">
 <meta property="og:title" content="Twitch-Werbung auf dem iPhone automatisch stumm schalten und ausblenden">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "Twitch-Werbung auf dem iPhone automatisch stumm schalten und ausblenden",
       "description": "Twitch baut Werbung in den Livestream ein, kein iPhone-Blocker kann sie herausschneiden. AdBlockTube schaltet sie stumm und blendet sie aus. Kostenlos.",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "Twitch-Werbung auf dem iPhone",
           "item": "https://adblocktube.com/de/twitch-ads-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "de",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ist das kostenlos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ja. Twitch-Werbung stumm schalten und ausblenden ist kostenlos, wie der Werbeblocker auf allen anderen Seiten in AdBlockTube."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Warum sehe ich trotzdem einen Countdown?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absichtlich. Twitchs eigener Hinweis und Timer bleiben sichtbar, damit du weißt, wann der Stream zurückkommt."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kann ich das ausschalten?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ja. Öffne Einstellungen → Twitch und schalte „Werbung blockieren“ aus. Dann läuft Werbung normal."
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="Brotkrumen"><a href="/de/">AdBlockTube</a> / Twitch-Werbung auf dem iPhone</nav>
     <h1>Twitch-Werbung auf dem iPhone automatisch stumm schalten und ausblenden</h1>
     <p class="lead">Twitch baut Werbung direkt in den Livestream ein, sie lässt sich also nicht herausschneiden wie bei YouTube. AdBlockTube macht das Nächstbeste: Während eine Werbung läuft, ist der Ton aus und das Bild dunkel, und beides kommt zurück, sobald der Stream weitergeht.</p>
-    <p class="byline">Aktualisiert am 28. November 2026 · Von Shidin, den Machern von AdBlockTube</p>
+    <p class="byline">Aktualisiert am 28. November 2026 · Von Ata Yıkılmaz, Entwickler von AdBlockTube</p>
     <figure class="figure promo"><img src="/img/appstore/iphone-09.jpg" alt="Jede Videoseite. Eine saubere App. 34 Video- und Social-Seiten, alle ohne Werbung." width="603" height="1311" fetchpriority="high"></figure>
 
     <h2>Schritte</h2>
@@ -187,17 +176,7 @@
       <h2>Weitere Anleitungen</h2>
       <ul>
         <li><a href="/de/block-youtube-ads-iphone/">YouTube-Werbung auf dem iPhone blockieren</a></li>
-        <li><a href="/de/youtube-background-play-iphone/">YouTube im Hintergrund abspielen auf dem iPhone</a></li>
         <li><a href="/de/youtube-picture-in-picture-iphone/">YouTube Bild-in-Bild auf dem iPhone nutzen</a></li>
-        <li><a href="/de/skip-youtube-sponsor-segments-iphone/">Sponsor-Abschnitte in YouTube-Videos auf dem iPhone überspringen</a></li>
-        <li><a href="/de/youtube-music-background-play-iphone/">YouTube Music im Hintergrund abspielen auf dem iPhone</a></li>
-        <li><a href="/de/youtube-music-carplay/">YouTube Music in CarPlay abspielen</a></li>
-        <li><a href="/de/youtube-sleep-timer-iphone/">Einen Schlaftimer für YouTube auf dem iPhone stellen</a></li>
-        <li><a href="/de/youtube-playback-speed-iphone/">YouTube auf dem iPhone mit 2-facher Geschwindigkeit ansehen</a></li>
-        <li><a href="/de/youtube-dislike-count-iphone/">YouTube-Dislikes auf dem iPhone sehen</a></li>
-        <li><a href="/de/youtube-premium-alternative-iphone/">Eine kostenlose YouTube-Premium-Alternative fürs iPhone</a></li>
-        <li><a href="/de/block-youtube-ads-safari-iphone/">YouTube-Werbung in Safari auf dem iPhone blockieren</a></li>
-        <li><a href="/de/hide-youtube-shorts-iphone/">YouTube Shorts auf dem iPhone ausblenden</a></li>
       </ul>
     </div>
   </div>
@@ -207,29 +186,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>Anleitungen</h2>
-        <ul>
-          <li><a href="/de/block-youtube-ads-iphone/">YouTube-Werbung blockieren</a></li>
-          <li><a href="/de/youtube-background-play-iphone/">Wiedergabe im Hintergrund</a></li>
-          <li><a href="/de/youtube-picture-in-picture-iphone/">Bild-in-Bild auf dem iPhone</a></li>
-          <li><a href="/de/skip-youtube-sponsor-segments-iphone/">Sponsor-Abschnitte überspringen</a></li>
-          <li><a href="/de/youtube-music-background-play-iphone/">YouTube Music im Hintergrund</a></li>
-          <li><a href="/de/youtube-music-carplay/">YouTube Music in CarPlay</a></li>
-          <li><a href="/de/youtube-sleep-timer-iphone/">YouTube-Schlaftimer</a></li>
-          <li><a href="/de/youtube-playback-speed-iphone/">YouTube mit 2× ansehen</a></li>
-          <li><a href="/de/youtube-dislike-count-iphone/">YouTube-Dislikes sehen</a></li>
-          <li><a href="/de/youtube-premium-alternative-iphone/">YouTube-Premium-Alternative</a></li>
-          <li><a href="/de/block-youtube-ads-safari-iphone/">YouTube-Werbung in Safari</a></li>
-          <li><a href="/de/hide-youtube-shorts-iphone/">YouTube Shorts ausblenden</a></li>
-          <li><a href="/de/twitch-ads-iphone/">Twitch-Werbung auf dem iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/de/#guides">Alle Anleitungen</a></li>
+          <li><a href="/about/">Über AdBlockTube (Englisch)</a></li>
+          <li><a href="/changelog/">Versionshinweise (Englisch)</a></li>
           <li><a href="/de/support/">Support</a></li>
           <li><a href="/privacy/">Datenschutz (Englisch)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -251,8 +215,8 @@
       </div>
     </div>
     <p>AdBlockTube ist ein unabhängiger Webbrowser. Es steht in keiner Verbindung zu YouTube, Google, Twitch oder einer anderen Website, die es öffnet, und wird von ihnen weder unterstützt noch gesponsert. YouTube ist eine Marke der Google LLC.</p>
-    <p>AdBlockTube wird von Shidin entwickelt · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube wird von Ata Yıkılmaz entwickelt, einem unabhängigen Entwickler · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

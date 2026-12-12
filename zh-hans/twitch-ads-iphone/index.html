@@ -39,7 +39,7 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/zh-hans/twitch-ads-iphone/">
 <meta property="og:title" content="在 iPhone 上自动静音并隐藏 Twitch 广告">
@@ -53,6 +53,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
+    {
       "@type": "TechArticle",
       "headline": "在 iPhone 上自动静音并隐藏 Twitch 广告",
       "description": "Twitch 把广告放进直播流里，iPhone 上的拦截器剪不掉。AdBlockTube 会在直播恢复前静音并隐藏画面。免费。",
@@ -62,14 +85,10 @@
       "dateModified": "2026-11-28",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
-        "@id": "https://adblocktube.com/#org",
-        "@type": "Organization",
-        "name": "Shidin",
-        "url": "https://shidin.com/",
-        "email": "shidin@shidin.com"
+        "@id": "https://adblocktube.com/#author"
       },
       "publisher": {
-        "@id": "https://adblocktube.com/#org"
+        "@id": "https://adblocktube.com/#author"
       },
       "about": {
         "@id": "https://adblocktube.com/#app"
@@ -90,36 +109,6 @@
           "position": 2,
           "name": "iPhone 上的 Twitch 广告",
           "item": "https://adblocktube.com/zh-hans/twitch-ads-iphone/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "zh-Hans",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "免费吗？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "免费。静音和隐藏 Twitch 广告和 AdBlockTube 里其他网站的广告屏蔽一样不收费。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "为什么还能看到倒计时？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "这是有意的。保留 Twitch 自己的标签和计时器，让你知道直播何时回来。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "可以关闭吗？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "可以。打开设置 → Twitch，关闭“拦截广告”，广告就会照常播放。"
-          }
         }
       ]
     }
@@ -146,7 +135,7 @@
     <nav class="crumbs" aria-label="导航路径"><a href="/zh-hans/">AdBlockTube</a> / iPhone 上的 Twitch 广告</nav>
     <h1>在 iPhone 上自动静音并隐藏 Twitch 广告</h1>
     <p class="lead">Twitch 把广告直接嵌进直播流，无法像 YouTube 那样剪掉。AdBlockTube 退而求其次：广告播放时声音关闭、画面变暗，直播一恢复，两者立刻回来。</p>
-    <p class="byline">更新于 2026年11月28日 · AdBlockTube 开发者 Shidin</p>
+    <p class="byline">更新于 2026年11月28日 · AdBlockTube 开发者 Ata Yıkılmaz</p>
     <figure class="figure promo"><img src="/img/appstore/iphone-09.jpg" alt="所有视频网站，一个干净的应用。34 个视频和社交网站，全部无广告。" width="603" height="1311" fetchpriority="high"></figure>
 
     <h2>步骤</h2>
@@ -187,17 +176,7 @@
       <h2>更多指南</h2>
       <ul>
         <li><a href="/zh-hans/block-youtube-ads-iphone/">如何在 iPhone 上屏蔽 YouTube 广告</a></li>
-        <li><a href="/zh-hans/youtube-background-play-iphone/">如何在 iPhone 上后台播放 YouTube</a></li>
         <li><a href="/zh-hans/youtube-picture-in-picture-iphone/">如何在 iPhone 上用画中画看 YouTube</a></li>
-        <li><a href="/zh-hans/skip-youtube-sponsor-segments-iphone/">如何在 iPhone 上跳过 YouTube 视频里的赞助片段</a></li>
-        <li><a href="/zh-hans/youtube-music-background-play-iphone/">如何在 iPhone 上后台播放 YouTube Music</a></li>
-        <li><a href="/zh-hans/youtube-music-carplay/">如何在 CarPlay 车载上听 YouTube Music</a></li>
-        <li><a href="/zh-hans/youtube-sleep-timer-iphone/">如何在 iPhone 上给 YouTube 设置睡眠定时器</a></li>
-        <li><a href="/zh-hans/youtube-playback-speed-iphone/">如何在 iPhone 上用 2 倍速看 YouTube</a></li>
-        <li><a href="/zh-hans/youtube-dislike-count-iphone/">如何在 iPhone 上查看 YouTube 的踩数</a></li>
-        <li><a href="/zh-hans/youtube-premium-alternative-iphone/">iPhone 上免费的 YouTube Premium 替代方案</a></li>
-        <li><a href="/zh-hans/block-youtube-ads-safari-iphone/">如何在 iPhone 的 Safari 中屏蔽 YouTube 广告</a></li>
-        <li><a href="/zh-hans/hide-youtube-shorts-iphone/">如何在 iPhone 上隐藏 YouTube Shorts</a></li>
       </ul>
     </div>
   </div>
@@ -207,29 +186,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>指南</h2>
-        <ul>
-          <li><a href="/zh-hans/block-youtube-ads-iphone/">屏蔽 YouTube 广告</a></li>
-          <li><a href="/zh-hans/youtube-background-play-iphone/">后台播放</a></li>
-          <li><a href="/zh-hans/youtube-picture-in-picture-iphone/">iPhone 画中画</a></li>
-          <li><a href="/zh-hans/skip-youtube-sponsor-segments-iphone/">跳过赞助片段</a></li>
-          <li><a href="/zh-hans/youtube-music-background-play-iphone/">YouTube Music 后台播放</a></li>
-          <li><a href="/zh-hans/youtube-music-carplay/">CarPlay 车载听 YouTube Music</a></li>
-          <li><a href="/zh-hans/youtube-sleep-timer-iphone/">YouTube 睡眠定时</a></li>
-          <li><a href="/zh-hans/youtube-playback-speed-iphone/">2 倍速看 YouTube</a></li>
-          <li><a href="/zh-hans/youtube-dislike-count-iphone/">查看 YouTube 踩数</a></li>
-          <li><a href="/zh-hans/youtube-premium-alternative-iphone/">YouTube Premium 替代</a></li>
-          <li><a href="/zh-hans/block-youtube-ads-safari-iphone/">Safari 中的 YouTube 广告</a></li>
-          <li><a href="/zh-hans/hide-youtube-shorts-iphone/">隐藏 YouTube Shorts</a></li>
-          <li><a href="/zh-hans/twitch-ads-iphone/">iPhone 上的 Twitch 广告</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/zh-hans/#guides">全部指南</a></li>
+          <li><a href="/about/">关于（英文）</a></li>
+          <li><a href="/changelog/">更新日志（英文）</a></li>
           <li><a href="/zh-hans/support/">支持</a></li>
           <li><a href="/privacy/">隐私政策（英文）</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -251,8 +215,8 @@
       </div>
     </div>
     <p>AdBlockTube 是一款独立的网页浏览器，与 YouTube、Google、Twitch 或它打开的任何网站均无关联，也未获得其认可或赞助。YouTube 是 Google LLC 的商标。</p>
-    <p>AdBlockTube 由 Shidin 开发 · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>AdBlockTube 由独立开发者 Ata Yıkılmaz 开发 · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

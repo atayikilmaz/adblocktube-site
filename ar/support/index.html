@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AdBlockTube">
-<meta property="og:locale" content="ar_AR">
+<meta property="og:locale" content="ar_SA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
@@ -52,6 +52,29 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://adblocktube.com/#author",
+      "name": "Ata Yıkılmaz",
+      "url": "https://adblocktube.com/about/",
+      "jobTitle": "Independent iOS developer",
+      "sameAs": [
+        "https://apps.apple.com/developer/ata-yikilmaz/id6824598172",
+        "https://github.com/atayikilmaz"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://adblocktube.com/#app",
+      "name": "AdBlockTube",
+      "url": "https://adblocktube.com/",
+      "operatingSystem": "iOS 26.1 or later",
+      "applicationCategory": "MultimediaApplication",
+      "installUrl": "https://apps.apple.com/app/id6827962789",
+      "author": {
+        "@id": "https://adblocktube.com/#author"
+      }
+    },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
@@ -118,29 +141,14 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>الأدلة</h2>
-        <ul>
-          <li><a href="/ar/block-youtube-ads-iphone/">حظر إعلانات YouTube</a></li>
-          <li><a href="/ar/youtube-background-play-iphone/">التشغيل في الخلفية</a></li>
-          <li><a href="/ar/youtube-picture-in-picture-iphone/">صورة داخل صورة على iPhone</a></li>
-          <li><a href="/ar/skip-youtube-sponsor-segments-iphone/">تخطي مقاطع الرعاية</a></li>
-          <li><a href="/ar/youtube-music-background-play-iphone/">YouTube Music في الخلفية</a></li>
-          <li><a href="/ar/youtube-music-carplay/">YouTube Music في CarPlay</a></li>
-          <li><a href="/ar/youtube-sleep-timer-iphone/">مؤقت النوم لـ YouTube</a></li>
-          <li><a href="/ar/youtube-playback-speed-iphone/">YouTube بسرعة 2×</a></li>
-          <li><a href="/ar/youtube-dislike-count-iphone/">عدد عدم الإعجاب في YouTube</a></li>
-          <li><a href="/ar/youtube-premium-alternative-iphone/">بديل YouTube Premium</a></li>
-          <li><a href="/ar/block-youtube-ads-safari-iphone/">إعلانات YouTube في Safari</a></li>
-          <li><a href="/ar/hide-youtube-shorts-iphone/">إخفاء YouTube Shorts</a></li>
-          <li><a href="/ar/twitch-ads-iphone/">إعلانات Twitch على iPhone</a></li>
-        </ul>
-      </div>
-      <div>
         <h2>AdBlockTube</h2>
         <ul>
-          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
+          <li><a href="/ar/#guides">كل الأدلة</a></li>
+          <li><a href="/about/">حول التطبيق (بالإنجليزية)</a></li>
+          <li><a href="/changelog/">سجل التغييرات (بالإنجليزية)</a></li>
           <li><a href="/ar/support/">الدعم</a></li>
           <li><a href="/privacy/">الخصوصية (بالإنجليزية)</a></li>
+          <li><a href="https://apps.apple.com/app/id6827962789">App Store</a></li>
         </ul>
       </div>
       <div>
@@ -162,8 +170,8 @@
       </div>
     </div>
     <p>AdBlockTube متصفح ويب مستقل، ولا يرتبط بـ YouTube أو Google أو Twitch أو أي موقع آخر يفتحه، ولا يحظى بتأييدها أو رعايتها. YouTube علامة تجارية لشركة Google LLC.</p>
-    <p>AdBlockTube من تطوير Shidin · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
-    <p>© 2026 Shidin</p>
+    <p>يطوّر AdBlockTube المطوّر المستقل Ata Yıkılmaz · <a href="mailto:shidin@shidin.com">shidin@shidin.com</a></p>
+    <p>© 2026 Ata Yıkılmaz</p>
   </div>
 </footer>
 <script src="/lang.js" defer></script>

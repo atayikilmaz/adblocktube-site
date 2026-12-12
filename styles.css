@@ -210,6 +210,9 @@ td { color: var(--text-2); }
 .table-scroll { overflow-x: auto; }
 .related { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); }
 .related ul { padding-inline-start: 20px; }
+.guide-list { columns: 2 300px; column-gap: 40px; padding-inline-start: 20px; margin: 0; }
+.guide-list li { margin-bottom: 10px; break-inside: avoid; }
+.muted { color: var(--text-3); font-weight: 400; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); background: var(--bg-deep); padding: 48px 0; font-size: 14px; color: var(--text-3); }

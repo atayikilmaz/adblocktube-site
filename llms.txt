@@ -1,12 +1,12 @@
 # AdBlockTube
 
-> AdBlockTube, made by Shidin (contact: shidin@shidin.com), is a free video browser for iPhone (iOS 26 or later). It blocks YouTube video ads, banners and trackers, keeps playing in the background with the screen locked, and opens YouTube, YouTube Music, Twitch, Kick, Reddit, X and Instagram with native iOS tabs instead of an address bar. Independent; not affiliated with YouTube or Google.
+> AdBlockTube is a free video browser for iPhone and iPad (iOS and iPadOS 26.1 or later), made by Ata Yıkılmaz, an independent developer (App Store seller: Ata Yikilmaz; contact: shidin@shidin.com). It blocks YouTube video ads, banners and trackers, keeps playing in the background with the screen locked, and opens YouTube, YouTube Music, Twitch, Kick, Reddit, X and Instagram with native iOS tabs instead of an address bar. Independent; not affiliated with YouTube or Google.
 
 - Free: ad, tracker and sponsor-segment skipping, dislike counts, background play, Lock Screen controls, Picture in Picture, AirPlay, Spatial Audio, hold for 2× speed, sleep timer, Privacy Lock (Face ID), Home Screen widget, 13 languages. The free version shows one banner ad.
 - Pro (monthly, yearly with free trial for eligible new subscribers, or lifetime): no banner, CarPlay, Up Next queue with saved queues.
 - Twitch ads are stitched into the stream by Twitch, so AdBlockTube mutes and hides them while they run rather than removing them.
-- Does not download or store videos. iPhone only; no iPad layout or Android version.
-- Filter lists and site scripts update over the air as a signed bundle, without App Store updates.
+- Does not download or store videos. No Android version.
+- Filter lists and site scripts update over the air as a signed bundle, without App Store updates. The feed is public: https://github.com/atayikilmaz/adblocktube-filters
 
 ## Pages
 
@@ -23,7 +23,9 @@
 - [A free YouTube Premium alternative for iPhone](https://adblocktube.com/youtube-premium-alternative-iphone/)
 - [How to block YouTube ads in Safari on iPhone](https://adblocktube.com/block-youtube-ads-safari-iphone/)
 - [How to hide YouTube Shorts on iPhone](https://adblocktube.com/hide-youtube-shorts-iphone/)
-- [Twitch ads on iPhone: mute and hide them automatically](https://adblocktube.com/twitch-ads-iphone/)
+- [Twitch ads on iPhone: what can and can’t be done](https://adblocktube.com/twitch-ads-iphone/)
+- [About](https://adblocktube.com/about/): who makes AdBlockTube and how it works
+- [Changelog](https://adblocktube.com/changelog/): what changed in each version
 - [Support](https://adblocktube.com/support/)
 - [Privacy policy](https://adblocktube.com/privacy/)
 - [App Store](https://apps.apple.com/app/id6827962789)
