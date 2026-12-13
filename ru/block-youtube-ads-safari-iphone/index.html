@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Как заблокировать рекламу YouTube в Safari на iPhone</title>
-<meta name="description" content="Почему блокировщики контента в Safari пропускают большую часть видеорекламы YouTube на iPhone и как смотреть без рекламы видео, открытые из Safari.">
+<meta name="description" content="Что реально работает против рекламы YouTube в Safari на iPhone: блокировщики контента, расширения со скриптами, приложение Userscripts и передача ссылок.">
 <link rel="canonical" href="https://adblocktube.com/ru/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/block-youtube-ads-safari-iphone/">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ru/block-youtube-ads-safari-iphone/">
 <meta property="og:title" content="Как заблокировать рекламу YouTube в Safari на iPhone">
-<meta property="og:description" content="Почему блокировщики контента в Safari пропускают большую часть видеорекламы YouTube на iPhone и как смотреть без рекламы видео, открытые из Safari.">
+<meta property="og:description" content="Что реально работает против рекламы YouTube в Safari на iPhone: блокировщики контента, расширения со скриптами, приложение Userscripts и передача ссылок.">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,11 +78,11 @@
     {
       "@type": "TechArticle",
       "headline": "Как заблокировать рекламу YouTube в Safari на iPhone",
-      "description": "Почему блокировщики контента в Safari пропускают большую часть видеорекламы YouTube на iPhone и как смотреть без рекламы видео, открытые из Safari.",
+      "description": "Что реально работает против рекламы YouTube в Safari на iPhone: блокировщики контента, расширения со скриптами, приложение Userscripts и передача ссылок.",
       "url": "https://adblocktube.com/ru/block-youtube-ads-safari-iphone/",
       "inLanguage": "ru",
       "datePublished": "2026-11-28",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-13",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
         "@id": "https://adblocktube.com/#author"
@@ -134,52 +134,34 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="Навигационная цепочка"><a href="/ru/">AdBlockTube</a> / Реклама YouTube в Safari</nav>
     <h1>Как заблокировать рекламу YouTube в Safari на iPhone</h1>
-    <p class="lead">Блокировщики контента в Safari убирают баннеры и трекеры, но большая часть видеорекламы YouTube всё равно показывается. Надёжный способ — открывать ссылки YouTube в приложении, которое убирает рекламу, и расширение AdBlockTube для Safari делает это за вас.</p>
-    <p class="byline">Обновлено 28 ноября 2026 г. · Ata Yıkılmaz, разработчик AdBlockTube</p>
-    <figure class="figure shot"><img src="/img/screen-03.jpg" alt="Ссылка YouTube из Сообщений открывается в AdBlockTube" width="540" height="1192" fetchpriority="high"></figure>
+    <p class="lead">В Safari на iPhone блокировщик контента убирает баннеры и трекеры YouTube, но рекламные ролики обычно остаются. Чтобы избавиться и от них, нужно расширение, которое запускает скрипты на страницах YouTube, либо передавать ссылки YouTube в приложение, которое вырезает рекламу. Ниже — что даёт каждый вариант и чем за него придётся платить.</p>
+    <p class="byline">Обновлено 13 декабря 2026 г. · Ata Yıkılmaz, разработчик AdBlockTube</p>
+    <figure class="figure shot"><img src="/img/screen-03.jpg" alt="Ссылка YouTube из «Сообщений» открывается в AdBlockTube, а не в Safari" width="540" height="1192" fetchpriority="high"></figure>
+    <h2>Вариант 1: блокировщик контента</h2>
+    <p>Установите любой блокировщик контента для Safari из App Store и включите его в Настройки → Приложения → Safari → Расширения. Он скроет баннеры YouTube и остановит трекеры на всех сайтах. Рекламные ролики по большей части выживут: они приходят с тех же серверов, что и видео.</p>
 
-    <h2>Почему блокировщики Safari пропускают видеорекламу</h2>
-    <p>Блокировщик контента работает по списку адресов и элементов страницы. YouTube отдаёт видеорекламу с тех же серверов, что и сами видео, поэтому блокировка рекламы заблокировала бы и видео. Баннеры и трекеры исчезают, а реклама перед видео обычно остаётся.</p>
-    <p>Расширения, которые запускают свои скрипты на YouTube, умеют больше, но часто ломаются, когда YouTube меняет плеер.</p>
+    <h2>Вариант 2: расширение со скриптами</h2>
+    <p>Веб-расширения Safari умеют запускать собственный код на youtube.com и пропускать рекламу прямо в плеере. В некоторых блокировщиках это платная функция, а бесплатное приложение с открытым кодом Userscripts позволяет добавлять скрипты самостоятельно, если вам это по силам. Оба способа работают, пока YouTube не изменит плеер, а потом ждут обновления.</p>
 
-    <h2>Шаги</h2>
+    <h2>Вариант 3: открывать ссылки YouTube в AdBlockTube</h2>
+    <p>AdBlockTube не блокирует рекламу внутри Safari. Его расширение для Safari делает одно: когда вы касаетесь ссылки на YouTube в Safari, «Сообщениях», WhatsApp или «Почте», видео открывается в AdBlockTube, где рекламы нет.</p>
     <ol class="steps">
-      <li>Установите <a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a> из App Store. Это бесплатно, нужна iOS 26 или новее.</li>
-      <li>Откройте настройки iOS → Программы → Safari → Расширения → AdBlockTube, включите его и выберите «Разрешить» для youtube.com и youtu.be.</li>
-      <li>Нажмите на ссылку YouTube в Safari, Сообщениях, WhatsApp или Почте. Она откроется в AdBlockTube и будет играть без рекламы.</li>
-      <li>Страницы, открытые из самого YouTube, остаются в Safari, так что youtube.com там по-прежнему доступен.</li>
+      <li>Откройте Настройки → Приложения → Safari → Расширения → AdBlockTube и включите «Использование расширения».</li>
+      <li>Разрешите его для youtube.com и youtu.be. На других сайтах оно не работает.</li>
+      <li>Коснитесь ссылки на YouTube — видео откроется в AdBlockTube; страницы, которые вы открываете с самого youtube.com, остаются в Safari.</li>
     </ol>
-    <div class="note"><p><strong>Установлено приложение YouTube?</strong> Пока оно установлено, iOS открывает ссылки YouTube в нём, а не в Safari, и расширение их не видит.</p></div>
 
-    <h2>Safari в сравнении с AdBlockTube</h2>
+    <h2 data-section="fix">Ссылки всё равно открываются не там</h2>
+    <ul>
+      <li><strong>Установлено приложение YouTube.</strong> Тогда iOS отдаёт ссылки YouTube ему ещё до Safari. Удалите его или удерживайте ссылку и выберите открытие в Safari.</li>
+      <li><strong>Расширение не разрешено на сайте.</strong> Проверьте, что у youtube.com и youtu.be выбрано «Разрешить», а не «Спрашивать».</li>
+      <li><strong>Частный доступ.</strong> Там расширения разрешаются отдельно — переключателем «В режиме Частного доступа» на той же странице расширения.</li>
+    </ul>
 
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th></th><th>Safari с блокировщиком</th><th>AdBlockTube</th></tr></thead>
-      <tbody>
-        <tr><td>Реклама до и во время видео</td><td>Обычно идёт</td><td>Блокируется</td></tr>
-        <tr><td>Баннеры и продвигаемые результаты</td><td>Блокируются</td><td>Блокируются</td></tr>
-        <tr><td>Трекеры</td><td>Блокируются</td><td>Блокируются</td></tr>
-        <tr><td>Играет при заблокированном экране</td><td>Ненадёжно</td><td>Да</td></tr>
-        <tr><td>Спонсорские вставки</td><td>Идут</td><td>Пропускаются</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 data-section="limits">Что выбрать</h2>
+    <p>Если вы в основном смотрите прямо в Safari и хотите там и оставаться, ближе всего к цели расширение со скриптами, с редкими неделями, когда оно не работает. Если же ссылки на YouTube вы чаще открываете из чатов и почты, надёжнее передавать их приложению. Скачивания не даёт ни один из вариантов; компромиссы разобраны в <a href="/ru/youtube-premium-alternative-iphone/">сравнении с Premium</a>.</p>
 
-    <div class="faq">
-      <details>
-        <summary>Блокирует ли AdBlockTube рекламу внутри Safari?</summary>
-        <p>Нет. Его расширение для Safari только передаёт ссылки YouTube в приложение, где реклама убирается. Другие сайты в Safari не меняются.</p>
-      </details>
-      <details>
-        <summary>Можно ли выключить расширение?</summary>
-        <p>Да, в любой момент в Настройках → Программы → Safari → Расширения. Ссылки YouTube снова будут открываться в Safari.</p>
-      </details>
-      <details>
-        <summary>Читает ли расширение мою историю?</summary>
-        <p>Нет. Оно работает только на страницах youtube.com и youtu.be и никуда ничего не отправляет.</p>
-      </details>
-    </div>
+    <p class="tested">Передача ссылок появилась в AdBlockTube 1.1, 9 ноября 2026 года. Путь в настройках проверен в iOS 26 на русском языке; в более ранних версиях iOS расширения находятся в Настройки → Safari → Расширения.</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">Скачать AdBlockTube в App Store</a></p>
     <div class="related">
       <h2>Другие инструкции</h2>
