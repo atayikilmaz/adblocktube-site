@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>iPhoneのSafariでYouTube広告をブロック</title>
-<meta name="description" content="SafariのコンテンツブロッカーでYouTubeの動画広告が消えない理由と、Safariから開いた動画を広告なしで見る方法。">
+<title>iPhoneのSafariでYouTube広告をブロックする方法</title>
+<meta name="description" content="iPhoneのSafariでYouTube広告に効く方法と効かない方法。コンテンツブロッカー、スクリプト型の機能拡張、アプリへの受け渡し。">
 <link rel="canonical" href="https://adblocktube.com/ja/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/block-youtube-ads-safari-iphone/">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ja/block-youtube-ads-safari-iphone/">
 <meta property="og:title" content="iPhoneのSafariでYouTube広告をブロックする方法">
-<meta property="og:description" content="SafariのコンテンツブロッカーでYouTubeの動画広告が消えない理由と、Safariから開いた動画を広告なしで見る方法。">
+<meta property="og:description" content="iPhoneのSafariでYouTube広告に効く方法と効かない方法。コンテンツブロッカー、スクリプト型の機能拡張、アプリへの受け渡し。">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,11 +78,11 @@
     {
       "@type": "TechArticle",
       "headline": "iPhoneのSafariでYouTube広告をブロックする方法",
-      "description": "SafariのコンテンツブロッカーでYouTubeの動画広告が消えない理由と、Safariから開いた動画を広告なしで見る方法。",
+      "description": "iPhoneのSafariでYouTube広告に効く方法と効かない方法。コンテンツブロッカー、スクリプト型の機能拡張、アプリへの受け渡し。",
       "url": "https://adblocktube.com/ja/block-youtube-ads-safari-iphone/",
       "inLanguage": "ja",
       "datePublished": "2026-11-28",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-13",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
         "@id": "https://adblocktube.com/#author"
@@ -134,52 +134,34 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">AdBlockTube</a> / SafariのYouTube広告</nav>
     <h1>iPhoneのSafariでYouTube広告をブロックする方法</h1>
-    <p class="lead">Safari のコンテンツブロッカーはバナーやトラッカーを止めますが、YouTube の動画広告はほとんど流れます。確実なのは、YouTube のリンクを広告を取り除くアプリで開くこと。AdBlockTube の Safari 機能拡張がそれを自動で行います。</p>
-    <p class="byline">2026年11月28日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
+    <p class="lead">iPhoneのSafariでは、コンテンツブロッカーを入れればYouTubeのバナーやトラッカーは消えますが、動画広告はたいてい残ります。動画広告まで消すには、YouTubeのページでスクリプトを動かす機能拡張を使うか、YouTubeのリンクを広告を取り除くアプリに渡すかのどちらかです。それぞれ何ができて何を諦めるのかをまとめました。</p>
+    <p class="byline">2026年12月13日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
     <figure class="figure shot"><img src="/img/screen-03.jpg" alt="メッセージのYouTubeリンクがAdBlockTubeで開く様子" width="540" height="1192" fetchpriority="high"></figure>
+    <h2>方法1：コンテンツブロッカー</h2>
+    <p>App StoreでSafari用のコンテンツブロッカーを入れ、iOSの「設定」→「アプリ」→「Safari」→「機能拡張」でオンにします。YouTubeのバナーが消え、どのサイトでもトラッカーが止まります。ただし動画広告は本編と同じサーバーから届くため、ほとんど残ります。</p>
 
-    <h2>Safari のコンテンツブロッカーが動画広告を止められない理由</h2>
-    <p>コンテンツブロッカーは、ブロックするアドレスやページ要素のリストで動きます。YouTube は動画広告を動画本体と同じサーバーから配信しているため、広告を止めると動画も止まってしまいます。バナーやトラッカーは消えても、動画前の広告はたいてい残ります。</p>
-    <p>YouTube 上で独自のスクリプトを実行する機能拡張はもっと多くのことができますが、YouTube がプレーヤーを変えるたびに動かなくなりがちです。</p>
+    <h2>方法2：スクリプトを動かす機能拡張</h2>
+    <p>SafariのWeb機能拡張は、youtube.comの上で独自のコードを動かし、プレーヤーの中の広告を飛ばせます。広告ブロッカーの有料オプションとして用意されているものがあるほか、無料でオープンソースの「Userscripts」アプリを使えば、自分でスクリプトを追加することもできます。どちらも、YouTubeがプレーヤーを変えると更新が出るまで効かなくなります。</p>
 
-    <h2>手順</h2>
+    <h2>方法3：YouTubeのリンクをAdBlockTubeに渡す</h2>
+    <p>AdBlockTubeは、Safariの中の広告はブロックしません。Safari機能拡張の役目はひとつだけで、SafariやメッセージやメールでYouTubeのリンクをタップしたとき、その動画をAdBlockTubeで開くことです。開いた先では広告が取り除かれています。</p>
     <ol class="steps">
-      <li>App Store から <a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a> をインストールします。無料で、iOS 26 以降が必要です。</li>
-      <li>iOS の設定 → アプリ → Safari → 機能拡張 → AdBlockTube を開いてオンにし、youtube.com と youtu.be を「許可」にします。</li>
-      <li>Safari、メッセージ、WhatsApp、メールで YouTube のリンクをタップします。AdBlockTube で開き、広告なしで再生されます。</li>
-      <li>YouTube 内から開いたページは Safari のままなので、Safari で youtube.com を見ることもできます。</li>
+      <li>iOSの「設定」→「アプリ」→「Safari」→「機能拡張」→「AdBlockTube」を開き、「機能拡張を許可」をオンにします。</li>
+      <li>youtube.comとyoutu.beを「許可」にします。ほかのサイトでは動きません。</li>
+      <li>YouTubeのリンクをタップすると、AdBlockTubeで再生されます。youtube.comの中からたどったページはSafariのままです。</li>
     </ol>
-    <div class="note"><p><strong>YouTube アプリが入っている場合</strong>は、iOS が YouTube のリンクを Safari ではなく YouTube アプリで開くため、機能拡張は動きません。</p></div>
 
-    <h2>Safari と AdBlockTube の比較</h2>
+    <h2 data-section="fix">リンクがほかの場所で開いてしまうとき</h2>
+    <ul>
+      <li><strong>YouTubeアプリが入っている。</strong>iOSはYouTubeのリンクを、Safariより先にYouTubeアプリに渡します。アプリを削除するか、リンクを長押ししてSafariで開いてください。</li>
+      <li><strong>サイトごとの許可がない。</strong>youtube.comとyoutu.beが「確認」ではなく「許可」になっているか見てください。</li>
+      <li><strong>プライベートブラウズで開いている。</strong>同じ機能拡張の画面で、「プライベートブラウズで許可」を別にオンにする必要があります。</li>
+    </ul>
 
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th></th><th>Safari + コンテンツブロッカー</th><th>AdBlockTube</th></tr></thead>
-      <tbody>
-        <tr><td>動画の前・途中の広告</td><td>たいてい流れる</td><td>ブロック</td></tr>
-        <tr><td>バナーとプロモーション結果</td><td>ブロック</td><td>ブロック</td></tr>
-        <tr><td>トラッカー</td><td>ブロック</td><td>ブロック</td></tr>
-        <tr><td>画面ロック中の再生</td><td>不安定</td><td>可能</td></tr>
-        <tr><td>スポンサー部分</td><td>流れる</td><td>スキップ</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 data-section="limits">どれを選べばいいか</h2>
+    <p>ふだんからSafariで見ていて、Safariから離れたくないなら、スクリプト型の機能拡張がいちばん近い選択肢です。ときどき効かない週があることは覚悟してください。チャットやメールのリンクから見ることが多いなら、アプリに渡すほうが安定します。なお、LINEなどのアプリ内ブラウザで開いたページではSafariの機能拡張は動かないので、Safariで開き直す必要があります。どの方法でもダウンロードはできません。その点は<a href="/ja/youtube-premium-alternative-iphone/">Premiumとの比較</a>で説明しています。</p>
 
-    <div class="faq">
-      <details>
-        <summary>AdBlockTube は Safari の中の広告もブロックしますか？</summary>
-        <p>いいえ。Safari 機能拡張は YouTube のリンクをアプリに渡すだけで、広告はアプリ側で取り除きます。Safari のほかのサイトは変わりません。</p>
-      </details>
-      <details>
-        <summary>機能拡張はオフにできますか？</summary>
-        <p>はい。設定 → アプリ → Safari → 機能拡張でいつでもオフにできます。YouTube のリンクはまた Safari で開くようになります。</p>
-      </details>
-      <details>
-        <summary>機能拡張は閲覧履歴を読みますか？</summary>
-        <p>いいえ。youtube.com と youtu.be のページでだけ動き、どこにも何も送信しません。</p>
-      </details>
-    </div>
+    <p class="tested">リンクの受け渡しは、2026年11月9日のAdBlockTube 1.1で加わりました。上のSafariの設定の場所は日本語表示のiOS 26のもので、それより前のiOSでは「設定」→「Safari」→「機能拡張」にあります。</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">App StoreでAdBlockTubeをダウンロード</a></p>
     <div class="related">
       <h2>ほかのガイド</h2>

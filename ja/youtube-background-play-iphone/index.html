@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>iPhoneでYouTubeをバックグラウンド再生する方法</title>
-<meta name="description" content="Premiumなしで、iPhoneの画面をロックしても別アプリでもYouTubeを聴き続ける方法。手順と、SafariやYouTubeアプリでできること。">
+<meta name="description" content="Premiumなしで、画面をロックしてもほかのアプリを開いてもYouTubeの音を流し続ける方法と、止まったときの対処。">
 <link rel="canonical" href="https://adblocktube.com/ja/youtube-background-play-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/youtube-background-play-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/youtube-background-play-iphone/">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ja/youtube-background-play-iphone/">
 <meta property="og:title" content="iPhoneでYouTubeをバックグラウンド再生する方法">
-<meta property="og:description" content="Premiumなしで、iPhoneの画面をロックしても別アプリでもYouTubeを聴き続ける方法。手順と、SafariやYouTubeアプリでできること。">
+<meta property="og:description" content="Premiumなしで、画面をロックしてもほかのアプリを開いてもYouTubeの音を流し続ける方法と、止まったときの対処。">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,11 +78,11 @@
     {
       "@type": "TechArticle",
       "headline": "iPhoneでYouTubeをバックグラウンド再生する方法",
-      "description": "Premiumなしで、iPhoneの画面をロックしても別アプリでもYouTubeを聴き続ける方法。手順と、SafariやYouTubeアプリでできること。",
+      "description": "Premiumなしで、画面をロックしてもほかのアプリを開いてもYouTubeの音を流し続ける方法と、止まったときの対処。",
       "url": "https://adblocktube.com/ja/youtube-background-play-iphone/",
       "inLanguage": "ja",
       "datePublished": "2026-11-15",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-13",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
         "@id": "https://adblocktube.com/#author"
@@ -134,61 +134,39 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">AdBlockTube</a> / バックグラウンド再生</nav>
     <h1>iPhoneでYouTubeをバックグラウンド再生する方法</h1>
-    <p class="lead">AdBlockTubeで動画を開いて再生し、iPhoneをロックするだけ。音は続き、ロック画面に再生・一時停止・スキップが表示されます。</p>
-    <p class="byline">2026年11月28日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
+    <p class="lead">画面をロックしてもYouTubeを流し続けるには、動画をWebページではなくiOSのメディアプレーヤーで再生する必要があります。AdBlockTubeで動画を開いて再生し、画面をロックするかほかのアプリに切り替えるだけ。音は止まらず、ロック画面に再生・一時停止・スキップのボタンが出ます。無料で、YouTubeアカウントもいりません。</p>
+    <p class="byline">2026年12月13日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
     <figure class="figure shot"><img src="/img/screen-02.jpg" alt="画面オフ時のロック画面：再生中カードと空間オーディオ" width="540" height="1192" fetchpriority="high"></figure>
-    <h2>手順</h2>
+    <h2>SafariやYouTubeアプリで止まってしまう理由</h2>
+    <p>YouTubeアプリのバックグラウンド再生はPremiumの機能です。Safariでは、画面をロックするとiOSがWeb上の動画を一時停止し、しばらくするとページそのものを休止させます。ロック画面で再生ボタンを押しても反応しないことが多いのはこのためです。AdBlockTubeは動画をiOSのプレーヤーに渡して再生します。PodcastアプリやApple Musicと同じプレーヤーなので、iOSはバックグラウンドでの再生を許してくれます。</p>
+
+    <h2>流しっぱなしにする手順</h2>
     <ol class="steps">
-      <li>App Storeから<a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a>をインストールします。無料で、iOS 26以降が必要です。</li>
-      <li>ホームからYouTubeを開きます。Safari機能拡張をオンにすれば、メッセージやLINE、メールのYouTubeリンクからも開けます。</li>
-      <li>動画を再生し、サイドボタンを押すか上にスワイプしてホームに戻ります。再生はそのまま続きます。</li>
-      <li>ロック画面、コントロールセンター、AirPodsで操作できます。AirPodsでは空間オーディオになります。</li>
-      <li>決まった時間に止めたいときは、プレーヤーのメニューでスリープタイマーを選びます。残り時間はロック画面とDynamic Islandに表示されます。</li>
+      <li>「設定」→「YouTube」→「ビデオプレーヤー」が「iOSビデオプレーヤー」になっているか確認します。バージョン1.7からはこれが標準です。</li>
+      <li>動画を再生してから、サイドボタンを押すかホーム画面に戻ります。</li>
+      <li>一時停止やスキップは、ロック画面、コントロールセンター、AirPods、車のボタンから操作できます。</li>
     </ol>
-    <div class="note"><p><strong>ロック画面で一時停止して、あとで戻ってきた場合は？</strong> AdBlockTubeがサイレント通知をひとつ送ります。タップすると続きから再生されます。</p></div>
 
-    <h2>ほかのアプリで止まってしまう理由</h2>
-    <p>YouTubeアプリのバックグラウンド再生はYouTube Premiumの機能です。Safariでは画面ロック時にWeb動画が一時停止されることが多く、そのあとロック画面で再生を押してもページが停止しているため反応しないことがよくあります。</p>
-    <p>AdBlockTubeはストリームを、Apple MusicやPodcastと同じiOSのメディアプレーヤーに渡します。そのためiOSはほかのオーディオアプリと同じように扱います。YouTube Musicの曲も同じように再生されます。</p>
+    <h2>ロック画面のボタンを好みに合わせる</h2>
+    <p>再生ボタンの左右は、最初は前の動画と次の動画への移動です。「設定」→「YouTube」→「ロック画面でスキップ」で10秒・15秒・30秒の早戻しと早送りに変えられるので、講義やポッドキャストを聴くときに便利です。一定の時間で止めたいときは<a href="/ja/youtube-sleep-timer-iphone/">スリープタイマー</a>を使ってください。</p>
 
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th></th><th>Safari</th><th>YouTubeアプリ（無料）</th><th>AdBlockTube</th></tr></thead>
-      <tbody>
-        <tr><td>画面ロック中も再生</td><td>不安定</td><td>不可</td><td>可</td></tr>
-        <tr><td>ロック画面の操作</td><td>ときどき</td><td>不可</td><td>可</td></tr>
-        <tr><td>ピクチャ・イン・ピクチャ</td><td>可</td><td>Premium</td><td>可</td></tr>
-        <tr><td>動画広告</td><td>あり</td><td>あり</td><td>ブロック</td></tr>
-        <tr><td>料金</td><td>無料</td><td>無料</td><td>無料</td></tr>
-      </tbody>
-    </table>
-    </div>
-
-    <h2>それでも止まるときは</h2>
+    <h2 data-section="fix">音が止まってしまったら</h2>
     <ul>
-      <li>Appスイッチャーでアプリを上にスワイプして閉じていないか確認してください。そこで閉じたアプリの再生はiOSがすべて止めます。</li>
-      <li>設定 → YouTube → ビデオプレーヤーを確認してください。iOSのプレーヤーで2回続けて失敗すると、AdBlockTubeがYouTubeのプレーヤーに戻すよう提案します。</li>
-      <li>解決しない場合は、動画のリンクを添えて<a href="/ja/support/">サポートページ</a>からご連絡ください。</li>
+      <li><strong>Appスイッチャーでアプリを閉じた。</strong>iOSでは、上にスワイプして閉じたアプリの再生は止まります。閉じずに、画面をロックするかホームに戻るだけにしてください。</li>
+      <li><strong>一時停止したまま時間がたった。</strong>AdBlockTubeが「一時停止中」という音の鳴らない通知を一度だけ送ります。「タップして再開。」とあるその通知をタップすれば、止めたところから続きます。</li>
+      <li><strong>「YouTubeのプレーヤー」を使っている。</strong>この設定では、長く一時停止したあとにロック画面の再生ボタンで再開できないことがあります。「iOSビデオプレーヤー」に戻してください。</li>
+      <li><strong>電話やほかのアプリが音を使った。</strong>終われば再生は自動で戻ります。戻らなければ再生ボタンを1回押してください。</li>
     </ul>
-    <div class="faq">
-      <details>
-        <summary>バックグラウンド再生に YouTube Premium は必要ですか？</summary>
-        <p>いいえ。AdBlockTube のバックグラウンド再生は無料で、ログインしていなくても使えます。</p>
-      </details>
-      <details>
-        <summary>AirPods や車でも使えますか？</summary>
-        <p>はい。AirPods、Bluetooth スピーカー、カーオーディオで音声が流れ、それぞれの再生・一時停止・スキップボタンで操作できます。</p>
-      </details>
-      <details>
-        <summary>AdBlockTube は動画を iPhone に保存しますか？</summary>
-        <p>いいえ。聴いている間ストリーミングするだけで、iPhone に保存することはありません。</p>
-      </details>
-    </div>
+
+    <h2 data-section="limits">バックグラウンド再生でできないこと</h2>
+    <p>動画は保存しないので、バックグラウンドでもネット接続が必要です。再生できるのは一度にひとつだけで、ほかのアプリで音楽をかけるとこちらは止まります。画面がオフのあいだ、画質が「自動」のiOSプレーヤーは音声とごく小さな映像だけを取得してデータを節約します。画面に戻った直後に映像が一瞬ぼやけるのはそのためです。</p>
+
+    <p class="tested">iOSプレーヤーは1.7（2026年11月18日）で標準になり、通話のあとの再開は1.9、画面オフ時のデータ節約は1.9.1（2026年12月1日）で加わりました。小さなウインドウで見る方法は<a href="/ja/youtube-picture-in-picture-iphone/">ピクチャインピクチャの解説</a>で紹介しています。</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">App StoreでAdBlockTubeをダウンロード</a></p>
     <div class="related">
       <h2>ほかのガイド</h2>
       <ul>
-        <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでYouTubeをピクチャ・イン・ピクチャで見る方法</a></li>
+        <li><a href="/ja/youtube-picture-in-picture-iphone/">iPhoneでYouTubeをピクチャインピクチャで見る方法</a></li>
         <li><a href="/ja/youtube-sleep-timer-iphone/">iPhoneでYouTubeにスリープタイマーをかける方法</a></li>
       </ul>
     </div>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>iPhoneでYouTubeのスポンサー区間をスキップする方法</title>
-<meta name="description" content="iPhoneでYouTube動画のスポンサー紹介、チャンネル登録のお願い、イントロを自動でスキップ。無料・初期設定でオン、スキップする内容も選べます。">
+<title>iPhoneでYouTube動画のスポンサー区間をスキップする方法</title>
+<meta name="description" content="SponsorBlockのデータで、YouTube動画の中の案件紹介や登録のお願いを自動で飛ばす方法。飛ばす対象、戻し方、送られる情報。">
 <link rel="canonical" href="https://adblocktube.com/ja/skip-youtube-sponsor-segments-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/skip-youtube-sponsor-segments-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/skip-youtube-sponsor-segments-iphone/">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ja/skip-youtube-sponsor-segments-iphone/">
 <meta property="og:title" content="iPhoneでYouTube動画のスポンサー区間をスキップする方法">
-<meta property="og:description" content="iPhoneでYouTube動画のスポンサー紹介、チャンネル登録のお願い、イントロを自動でスキップ。無料・初期設定でオン、スキップする内容も選べます。">
+<meta property="og:description" content="SponsorBlockのデータで、YouTube動画の中の案件紹介や登録のお願いを自動で飛ばす方法。飛ばす対象、戻し方、送られる情報。">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,11 +78,11 @@
     {
       "@type": "TechArticle",
       "headline": "iPhoneでYouTube動画のスポンサー区間をスキップする方法",
-      "description": "iPhoneでYouTube動画のスポンサー紹介、チャンネル登録のお願い、イントロを自動でスキップ。無料・初期設定でオン、スキップする内容も選べます。",
+      "description": "SponsorBlockのデータで、YouTube動画の中の案件紹介や登録のお願いを自動で飛ばす方法。飛ばす対象、戻し方、送られる情報。",
       "url": "https://adblocktube.com/ja/skip-youtube-sponsor-segments-iphone/",
       "inLanguage": "ja",
       "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-13",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
         "@id": "https://adblocktube.com/#author"
@@ -134,47 +134,30 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">AdBlockTube</a> / スポンサー区間をスキップ</nav>
     <h1>iPhoneでYouTube動画のスポンサー区間をスキップする方法</h1>
-    <p class="lead">AdBlockTubeでYouTubeを見ると、動画内の有料スポンサー紹介は自動で飛ばされます。どの種類の区間を飛ばすかは自分で選べます。</p>
-    <p class="byline">2026年11月15日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
-    <figure class="figure shot"><img src="/img/screen-01.jpg" alt="広告がブロックされたAdBlockTubeのYouTube動画" width="540" height="1192" fetchpriority="high"></figure>
-    <h2>手順</h2>
-    <ol class="steps">
-      <li>App Storeから<a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a>をインストールします。無料で、iOS 26以降が必要です。</li>
-      <li>ホームからYouTubeを開いて動画を再生します。スポンサーのスキップは最初からオンです。</li>
-      <li>スポンサー紹介が始まると動画がその部分を飛ばし、「スポンサーをスキップしました」と短く表示されます。</li>
-      <li>スキップする内容を変えるには、設定 → YouTube → スキップする区間を開きます。</li>
-    </ol>
+    <p class="lead">動画の中のスポンサー紹介、いわゆる案件の部分は、クリエイターがアップロードした動画そのものの一部なので、広告ブロッカーでは消せません。できるのは、視聴者がSponsorBlockという公開データベースに登録した時刻を使って飛ばすことです。AdBlockTubeはiPhoneでこれを自動で行い、最初からオンになっています。飛ばすたびに通知と「取り消す」ボタンが出ます。</p>
+    <p class="byline">2026年12月13日更新 · AdBlockTube開発者 Ata Yıkılmaz</p>
+    <figure class="figure shot"><img src="/img/screen-01.jpg" alt="AdBlockTubeで再生中のYouTube動画" width="540" height="1192" fetchpriority="high"></figure>
+    <h2>スキップされるときの様子</h2>
+    <p>マークされた区間にさしかかると、動画はその区間の終わりまで進み、「スポンサーをスキップしました」という短い通知が出ます。見たかったときは、通知の「取り消す」をタップすれば戻れます。これまでに飛ばした区間の数は、設定画面で確認できます。</p>
 
-    <h2>スキップできる区間</h2>
-    <p>区間は視聴者が公開のコミュニティデータベースに登録しているため、人気の動画なら投稿から数時間で登録されることがほとんどです。初期設定では次の4種類を飛ばします。</p>
+    <h2>どの区間を飛ばすか選ぶ</h2>
+    <p>「設定」→「YouTube」→「スキップする区間」を開きます。最初からオンなのは「スポンサー」「無償／自己宣伝」「インタラクションのお願い」（高評価やチャンネル登録の呼びかけ）「音楽以外の区間」（ミュージックビデオの曲以外の部分）の4種類です。「休憩／イントロのアニメーション」「プレビュー／振り返り」「脱線」「終了画面／クレジット」も追加できます。すべてやめたいときは「スポンサー区間をスキップ」をオフにします。</p>
+    <p>YouTube Musicには「設定」→「YouTube Music」に別のリストがあり、自分で追加しない限り、飛ばすのは曲以外のおしゃべりの部分だけです。</p>
+
+    <h2>案件紹介とYouTubeの広告は別もの</h2>
+    <p>YouTubeの広告は、YouTubeが差し込む独立した動画で、アプリは別の方法でこれをブロックしています。くわしくは<a href="/ja/block-youtube-ads-iphone/">YouTubeの広告をブロックする方法</a>をどうぞ。案件紹介のほうは、クリエイター本人が動画ファイルの中で話している部分です。好きなチャンネルのスポンサーを応援したいなら、「スポンサー」だけをオフにして、ほかの種類は残しておけます。</p>
+
+    <h2 data-section="fix">区間が飛ばされないとき</h2>
     <ul>
-      <li><strong>スポンサー：</strong>有料の宣伝、紹介リンク、投稿者が読み上げる広告</li>
-      <li><strong>自己宣伝：</strong>グッズ、寄付のお願い、投稿者のほかのチャンネル</li>
-      <li><strong>アクションのお願い：</strong>「高評価とチャンネル登録をお願いします」</li>
-      <li><strong>音楽以外の部分：</strong>ミュージックビデオ内のトークや寸劇</li>
+      <li><strong>まだ誰もマークしていない。</strong>新しい動画や再生数の少ない動画には、区間が登録されていないことがよくあります。人気のチャンネルなら、公開から数時間で登録されるのが普通です。</li>
+      <li><strong>その種類がオフになっている。</strong>イントロや振り返りは、その種類をオンにしたときだけ飛ばされます。</li>
+      <li><strong>飛んだ位置がずれている。</strong>区間は視聴者の投票で決まるので、おかしな区間はたいてい後の投票で直ります。それまでは「取り消す」で戻してください。</li>
     </ul>
-    <p>イントロ、エンドカードとクレジット、予告と振り返り、本題から外れた雑談もオンにできます。</p>
 
-    <h2>スポンサー紹介はYouTube広告ではない</h2>
-    <p>YouTube自体の動画広告はYouTubeから配信され、別にブロックされます（<a href="/ja/block-youtube-ads-iphone/">iPhoneでYouTubeの広告をブロックする方法</a>）。スポンサー紹介は投稿者が撮影した動画ファイルそのものの一部なので、どんな広告ブロッカーでも消せません。避けるには飛ばすしかなく、AdBlockTubeはデータベースのタイムスタンプを使ってそれを行います。</p>
+    <h2 data-section="limits">できないことと、送られる情報</h2>
+    <p>話の流れに溶け込んだ紹介までは消せませんし、ライブ配信では何もスキップしません。区間を調べるときにアプリがSponsorBlockへ送るのは、動画IDから作ったハッシュの先頭の数文字だけです。動画IDそのもの、アカウント、視聴履歴は送りません。くわしくは<a href="/privacy/">プライバシーポリシー（英語）</a>に書いてあります。</p>
 
-    <h2>プライバシー</h2>
-    <p>区間を調べるとき、アプリが送るのは動画IDのハッシュの短い先頭部分だけです。完全なID、アカウント、履歴は送りません。詳しくは<a href="/privacy/">プライバシーポリシー</a>（英語）をご覧ください。</p>
-
-    <div class="faq">
-      <details>
-        <summary>スポンサーのスキップは無料ですか？</summary>
-        <p>はい。無料版の機能で、これからも無料です。</p>
-      </details>
-      <details>
-        <summary>YouTube Musicでも使えますか？</summary>
-        <p>はい。YouTube Musicではミュージックビデオ内のトークや寸劇を飛ばします。区間は設定 → YouTube Musicで選べます。</p>
-      </details>
-      <details>
-        <summary>スポンサー紹介が飛ばされませんでした。なぜ？</summary>
-        <p>その区間がまだ誰にも登録されていないためです。新しい動画や視聴の少ない動画は、データベースに区間がないことがあります。</p>
-      </details>
-    </div>
+    <p class="tested">スポンサーのスキップは、バージョン1.4（2026年11月12日）から最初からオンになりました。上の区間の名前は、日本語表示にしたバージョン1.9.1の設定画面と同じです。</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">App StoreでAdBlockTubeをダウンロード</a></p>
     <div class="related">
       <h2>ほかのガイド</h2>

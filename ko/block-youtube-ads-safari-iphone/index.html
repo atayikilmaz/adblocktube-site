@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>iPhone Safari에서 YouTube 광고 차단하기</title>
-<meta name="description" content="Safari 콘텐츠 차단기가 YouTube 동영상 광고를 대부분 못 막는 이유와, Safari에서 연 동영상을 광고 없이 보는 방법.">
+<title>iPhone Safari에서 YouTube 광고 차단하는 방법</title>
+<meta name="description" content="iPhone Safari에서 YouTube 광고에 실제로 통하는 방법. 콘텐츠 차단기, 스크립트 확장 프로그램, 광고 없는 앱으로 링크 넘기기.">
 <link rel="canonical" href="https://adblocktube.com/ko/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="en" href="https://adblocktube.com/block-youtube-ads-safari-iphone/">
 <link rel="alternate" hreflang="de" href="https://adblocktube.com/de/block-youtube-ads-safari-iphone/">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="hi_IN">
 <meta property="og:url" content="https://adblocktube.com/ko/block-youtube-ads-safari-iphone/">
 <meta property="og:title" content="iPhone Safari에서 YouTube 광고 차단하는 방법">
-<meta property="og:description" content="Safari 콘텐츠 차단기가 YouTube 동영상 광고를 대부분 못 막는 이유와, Safari에서 연 동영상을 광고 없이 보는 방법.">
+<meta property="og:description" content="iPhone Safari에서 YouTube 광고에 실제로 통하는 방법. 콘텐츠 차단기, 스크립트 확장 프로그램, 광고 없는 앱으로 링크 넘기기.">
 <meta property="og:image" content="https://adblocktube.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,11 +78,11 @@
     {
       "@type": "TechArticle",
       "headline": "iPhone Safari에서 YouTube 광고 차단하는 방법",
-      "description": "Safari 콘텐츠 차단기가 YouTube 동영상 광고를 대부분 못 막는 이유와, Safari에서 연 동영상을 광고 없이 보는 방법.",
+      "description": "iPhone Safari에서 YouTube 광고에 실제로 통하는 방법. 콘텐츠 차단기, 스크립트 확장 프로그램, 광고 없는 앱으로 링크 넘기기.",
       "url": "https://adblocktube.com/ko/block-youtube-ads-safari-iphone/",
       "inLanguage": "ko",
       "datePublished": "2026-11-28",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-13",
       "image": "https://adblocktube.com/img/og.jpg",
       "author": {
         "@id": "https://adblocktube.com/#author"
@@ -134,52 +134,34 @@
   <div class="narrow">
     <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">AdBlockTube</a> / Safari의 YouTube 광고</nav>
     <h1>iPhone Safari에서 YouTube 광고 차단하는 방법</h1>
-    <p class="lead">Safari 콘텐츠 차단기는 배너와 추적기를 막지만 YouTube 동영상 광고는 대부분 그대로 나옵니다. 확실한 방법은 YouTube 링크를 광고를 없애 주는 앱에서 여는 것이고, AdBlockTube의 Safari 확장 프로그램이 이를 대신 해 줍니다.</p>
-    <p class="byline">2026년 11월 28일 업데이트 · AdBlockTube 개발자 Ata Yıkılmaz</p>
+    <p class="lead">iPhone Safari에서 콘텐츠 차단기를 쓰면 YouTube의 배너와 추적기는 사라지지만 동영상 광고는 대개 남습니다. 동영상 광고까지 없애려면 YouTube 페이지에서 스크립트를 실행하는 확장 프로그램을 쓰거나, YouTube 링크를 광고를 걷어 내는 앱으로 넘겨야 합니다. 방법마다 무엇이 되고 무엇을 포기해야 하는지 정리했습니다.</p>
+    <p class="byline">2026년 12월 13일 업데이트 · AdBlockTube 개발자 Ata Yıkılmaz</p>
     <figure class="figure shot"><img src="/img/screen-03.jpg" alt="메시지의 YouTube 링크가 AdBlockTube에서 열리는 모습" width="540" height="1192" fetchpriority="high"></figure>
+    <h2>방법 1: 콘텐츠 차단기</h2>
+    <p>App Store에서 Safari용 콘텐츠 차단기를 설치하고 iOS 설정 → 앱 → Safari → 확장 프로그램에서 켭니다. YouTube 배너가 사라지고 모든 사이트에서 추적기가 막힙니다. 하지만 동영상 광고는 본편과 같은 서버에서 오기 때문에 대부분 남습니다.</p>
 
-    <h2>Safari 콘텐츠 차단기가 동영상 광고를 못 막는 이유</h2>
-    <p>콘텐츠 차단기는 차단할 주소와 페이지 요소 목록으로 동작합니다. YouTube는 동영상 광고를 동영상과 같은 서버에서 보내기 때문에 광고를 막으면 동영상도 막힙니다. 배너와 추적기는 사라져도 동영상 앞 광고는 대개 남습니다.</p>
-    <p>YouTube에서 자체 스크립트를 실행하는 확장 프로그램은 더 많은 걸 할 수 있지만, YouTube가 플레이어를 바꿀 때마다 자주 고장 납니다.</p>
+    <h2>방법 2: 스크립트를 실행하는 확장 프로그램</h2>
+    <p>Safari 웹 확장 프로그램은 youtube.com 위에서 자체 코드를 실행해 플레이어 안의 광고를 건너뛸 수 있습니다. 일부 광고 차단기는 이 기능을 유료 옵션으로 제공하고, 무료 오픈 소스 앱인 Userscripts를 쓰면 스크립트를 직접 넣을 수도 있습니다. 둘 다 YouTube가 플레이어를 바꾸면 업데이트가 나올 때까지 작동하지 않습니다.</p>
 
-    <h2>방법</h2>
+    <h2>방법 3: YouTube 링크를 AdBlockTube로 넘기기</h2>
+    <p>AdBlockTube는 Safari 안의 광고를 막지 않습니다. Safari 확장 프로그램이 하는 일은 하나뿐입니다. Safari나 메시지, 메일에서 YouTube 링크를 탭하면 그 영상을 AdBlockTube에서 여는 것이고, 거기서는 광고가 제거되어 있습니다.</p>
     <ol class="steps">
-      <li>App Store에서 <a href="https://apps.apple.com/app/id6827962789">AdBlockTube</a>를 설치하세요. 무료이며 iOS 26 이상이 필요합니다.</li>
-      <li>iOS 설정 → 앱 → Safari → 확장 프로그램 → AdBlockTube를 열어 켜고, youtube.com과 youtu.be를 허용으로 설정하세요.</li>
-      <li>Safari, 메시지, WhatsApp, 메일에서 YouTube 링크를 탭하세요. AdBlockTube에서 열려 광고 없이 재생됩니다.</li>
-      <li>YouTube 안에서 연 페이지는 Safari에 그대로 남으므로 Safari에서 youtube.com을 계속 볼 수 있습니다.</li>
+      <li>iOS 설정 → 앱 → Safari → 확장 프로그램 → AdBlockTube로 들어가 ‘확장 프로그램 허용’을 켭니다.</li>
+      <li>youtube.com과 youtu.be를 ‘허용’으로 둡니다. 다른 사이트에서는 작동하지 않습니다.</li>
+      <li>YouTube 링크를 탭하면 AdBlockTube에서 재생됩니다. youtube.com 안에서 이동한 페이지는 Safari에 그대로 남습니다.</li>
     </ol>
-    <div class="note"><p><strong>YouTube 앱이 설치되어 있나요?</strong> 설치되어 있는 동안 iOS는 YouTube 링크를 Safari 대신 YouTube 앱에서 열기 때문에 확장 프로그램이 링크를 보지 못합니다.</p></div>
 
-    <h2>Safari와 AdBlockTube 비교</h2>
+    <h2 data-section="fix">링크가 다른 곳에서 열린다면</h2>
+    <ul>
+      <li><strong>YouTube 앱이 설치되어 있습니다.</strong> iOS는 YouTube 링크를 Safari보다 먼저 YouTube 앱에 넘깁니다. 앱을 지우거나, 링크를 길게 눌러 Safari로 여세요.</li>
+      <li><strong>사이트 권한이 없습니다.</strong> youtube.com과 youtu.be가 ‘묻기’가 아니라 ‘허용’인지 확인하세요.</li>
+      <li><strong>개인정보 보호 브라우징입니다.</strong> 같은 확장 프로그램 화면에서 ‘개인정보 보호 브라우징에서 허용’을 따로 켜야 합니다.</li>
+    </ul>
 
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th></th><th>Safari + 콘텐츠 차단기</th><th>AdBlockTube</th></tr></thead>
-      <tbody>
-        <tr><td>동영상 앞과 중간 광고</td><td>대개 나옴</td><td>차단</td></tr>
-        <tr><td>배너와 홍보 결과</td><td>차단</td><td>차단</td></tr>
-        <tr><td>추적기</td><td>차단</td><td>차단</td></tr>
-        <tr><td>화면 잠금 중 재생</td><td>불안정</td><td>예</td></tr>
-        <tr><td>스폰서 구간</td><td>나옴</td><td>건너뜀</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 data-section="limits">무엇을 고를까</h2>
+    <p>평소 Safari에서 보고 Safari를 떠나고 싶지 않다면 스크립트 확장 프로그램이 가장 가까운 선택입니다. 가끔 안 되는 주가 있다는 점은 감안해야 합니다. 채팅이나 메일 속 링크로 보는 일이 많다면 앱으로 넘기는 편이 안정적입니다. 참고로 카카오톡 같은 앱의 인앱 브라우저로 연 페이지에서는 Safari 확장 프로그램이 작동하지 않으니 Safari에서 다시 여세요. 어떤 방법도 영상 저장은 되지 않습니다. 이 부분은 <a href="/ko/youtube-premium-alternative-iphone/">Premium과의 비교</a>에서 설명합니다.</p>
 
-    <div class="faq">
-      <details>
-        <summary>AdBlockTube가 Safari 안의 광고도 막나요?</summary>
-        <p>아니요. Safari 확장 프로그램은 YouTube 링크를 앱에 넘길 뿐이고, 광고는 앱에서 제거됩니다. Safari의 다른 사이트는 바뀌지 않습니다.</p>
-      </details>
-      <details>
-        <summary>확장 프로그램을 끌 수 있나요?</summary>
-        <p>네. 설정 → 앱 → Safari → 확장 프로그램에서 언제든 끌 수 있습니다. 그러면 YouTube 링크가 다시 Safari에서 열립니다.</p>
-      </details>
-      <details>
-        <summary>확장 프로그램이 제 방문 기록을 읽나요?</summary>
-        <p>아니요. youtube.com과 youtu.be 페이지에서만 동작하고 아무 데도 아무것도 보내지 않습니다.</p>
-      </details>
-    </div>
+    <p class="tested">링크 넘기기는 2026년 11월 9일 AdBlockTube 1.1에서 추가되었습니다. 위의 Safari 설정 위치는 한국어로 설정한 iOS 26 기준이며, 그 이전 iOS에서는 설정 → Safari → 확장 프로그램에 있습니다.</p>
     <p><a class="btn btn-primary" href="https://apps.apple.com/app/id6827962789">App Store에서 AdBlockTube 다운로드</a></p>
     <div class="related">
       <h2>다른 가이드</h2>
